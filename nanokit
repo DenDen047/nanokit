@@ -226,15 +226,26 @@ register_shared_stdio_mcp() {
     fi
 }
 
-sync_shared_http_mcps() {
+sync_shared_mcps() {
     local diff_only="${1:-false}"
-    print_step "Syncing client-safe shared HTTP MCP registrations..."
+    print_step "Syncing shared MCP registrations..."
     register_shared_http_mcp scrapling "http://127.0.0.1:${SCRAPLING_MCP_PORT:-8323}/mcp" "$diff_only"
     register_shared_http_mcp zotero "http://127.0.0.1:${ZOTERO_MCP_PORT:-8321}/mcp" "$diff_only"
     register_shared_http_mcp deepwiki "https://mcp.deepwiki.com/mcp" "$diff_only"
     # Agent Reach が推す Exa 検索。upstream は npm の mcporter 経由で呼ぶが、
     # 実体はキー不要の HTTP MCP なので両クライアントへ直接登録する。
     register_shared_http_mcp exa "https://mcp.exa.ai/mcp" "$diff_only"
+    # GUI clients may not inherit the shell PATH. Resolve pixi at registration time.
+    if command -v blender >/dev/null || [[ -d /Applications/Blender.app ||
+          -d "$HOME/Library/Application Support/Blender" || -d "${XDG_CONFIG_HOME:-$HOME/.config}/blender" ||
+          -d "$HOME/.var/app/org.blender.Blender" ]]; then
+        if command -v pixi >/dev/null; then
+            register_shared_stdio_mcp blender "$diff_only" "$(command -v pixi)" run --locked \
+                --manifest-path "$NANOKIT_ROOT/claude/mcp-servers/blender/pixi.toml" mcp-for-blender --host 127.0.0.1
+        else
+            print_warning "Blender found but pixi is missing; skipping Blender MCP registration."
+        fi
+    fi
     # Money Forward ME, read-only, served over ssh by the homelab moneyforward LXC. Only on a Mac that has the
     # key from homelab/ct/moneyforward/create.sh, so other hosts do not get a server that cannot connect.
     if [[ -f "$HOME/.ssh/moneyforward_ed25519" ]]; then
@@ -855,11 +866,11 @@ agent_config_sync() {
     local arg
     for arg in "$@"; do
         if [[ "$arg" == "--diff" ]]; then
-            sync_shared_http_mcps true
+            sync_shared_mcps true
             return 0
         fi
     done
-    sync_shared_http_mcps
+    sync_shared_mcps
 }
 
 # Compatibility for existing scripts and muscle memory.

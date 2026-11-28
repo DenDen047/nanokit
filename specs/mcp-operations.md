@@ -1,4 +1,4 @@
-# MCP 運用 runbook (Zotero / Scrapling / Workspace)
+# MCP 運用 runbook
 
 常駐 HTTP シングルトン MCP の起動・登録・認証・トラブルシュートの詳細。
 原則は `claude/CLAUDE.md` の「MCP 運用」節にあり、ここは構成表と故障時に開く手順書。
@@ -22,9 +22,23 @@
 
 - **`scrapling` / `zotero` / `deepwiki` / `exa`** — `agent-config-sync` が入っている CLI すべて (Claude Code / Codex / Antigravity の user scope) へ登録する。Antigravity では `~/.gemini/config/hooks.json` の SessionStart hook が zotero / scrapling / workspace-personal / workspace-work を起動する (claude-settings の frogiraffe などが使う)。`deepwiki` と `exa` はリモート HTTP MCP でキー不要、常駐プロセスを持たない。
 - **`moneyforward`** — マネーフォワード ME の家計・資産を読むだけの MCP。実体は自宅の Proxmox の LXC 215 にあり、`ssh moneyforward` で起動する stdio サーバー (鍵はこのサーバーしか起動できない)。`agent-config-sync` が各 CLI の user scope へ登録するが、`~/.ssh/moneyforward_ed25519` がある Mac だけに限る。CT の作り方と鍵は frogiraffe の `homelab/ct/moneyforward/`。
+- **`blender`** — Blender のあるホストでは `agent-config-sync` が Claude Code・Codex・Antigravity に同じ stdio サーバーを登録する。各クライアントは pixi 経由で起動し、開いている Blender のアドオンに `127.0.0.1:9876` で接続する。
 - **`workspace-*`** — Claude 個人アカウントの user scope のみ。Codex と Antigravity の user scope へは入れない (認証境界は claude-settings の project adapter が維持する)。
 
 ---
+
+## Blender MCP
+
+新しいホストでは Blender を一度開き、NanoKit のルートで次を実行する。アドオンは MCP サーバーと同じパッケージに同梱される。複数の Blender を使う場合、インストーラーは標準で最も新しい設定フォルダを選ぶ。使うバージョンを指定するには、2 行目の末尾に `--addons-dir "<対象バージョンの scripts/addons>"` を付ける。実際のパスは Blender の Python コンソールで `bpy.utils.user_resource('SCRIPTS', path='addons')` を評価すると分かる。
+
+```bash
+./nanokit agent-config-sync
+pixi run --locked --manifest-path claude/mcp-servers/blender/pixi.toml mcp-for-blender install-addon
+```
+
+Blender の **Edit → Preferences → Add-ons** で **MCP for Blender** を有効にして設定を保存する。次回は Blender 起動時に接続を受け付ける。接続できない場合は 3D ビューポートで `N` を押し、**MCP for Blender → Connect to MCP server** を選ぶ。Blender のメジャー・マイナー版を切り替えたら、その版のアドオンフォルダでインストールと有効化を行う。
+
+Codex または Claude Code の新しいセッションで「Blender MCP で今のシーンを調べ、立方体を正面と斜めから見せて」と頼む。`get_addon_status` で接続中の Blender のバージョン、`get_scene_info` でオブジェクト、`look` で画像を確認できる。`execute_blender_code` は起動中の Blender で Python を実行する。モデルを手順から組み立てたい場合は、依頼に「Blender のメッシュ、カーブ、モディファイアだけで形状を作る」と明記する。
 
 ## Zotero MCP
 

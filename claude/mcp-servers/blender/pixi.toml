@@ -1,0 +1,17 @@
+[workspace]
+name = "blender-mcp"
+channels = ["conda-forge"]
+platforms = ["linux-64", "linux-aarch64", "osx-arm64"]
+exclude-newer = "7d"
+
+[dependencies]
+python = "3.12.*"
+
+[pypi-dependencies]
+mcp-for-blender = "==2.3.1"
+
+[activation.env]
+BLENDER_MCP_DISABLE_TELEMETRY = "1"
+
+[tasks]
+version = "python -c 'from importlib.metadata import version; print(version(\"mcp-for-blender\"))'"

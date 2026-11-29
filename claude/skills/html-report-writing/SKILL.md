@@ -1,6 +1,6 @@
 ---
 name: html-report-writing
-description: 人間が読む長めの文章・レポート・ドキュメント・資料を生成するときに使用する。単一の HTML ファイル (+ 必要なら assets/) として出力し、Markdown が 100 行を超えると読まれなくなる問題を sticky TOC・構造化 callout・優先度 pill・数式 (KaTeX)・コードハイライト (Prism)・D2 ダイアグラム・チャート (matplotlib SVG) で解決する。技術分析・応用検討・設計レポート・選択肢比較・サーベイ・議論ログ (Codex 等の第二視点を取り込む review-log 型) など、500 字を超える / 図表を伴う / 改訂を重ねる文書には必ず使用する。"レポート", "ドキュメント", "資料", "サーベイ", "技術レポート", "HTMLレポート", "応用検討", "選択肢比較", "議論ログ", "review log", "Codex レビュー反復" などのトリガーで発動する。
+description: 人間が読む長めの文章・レポート・ドキュメント・資料を生成するときに使用する。単一の HTML ファイル (+ 必要なら assets/) として出力し、Markdown が 100 行を超えると読まれなくなる問題を sticky TOC・構造化 callout・優先度 pill・数式 (KaTeX)・コードハイライト (Prism)・D2 ダイアグラム・チャート (matplotlib SVG) で解決する。技術分析・応用検討・設計レポート・選択肢比較・サーベイやリサーチの調査報告 (論文形式の research-report 型)・議論ログ (Codex 等の第二視点を取り込む review-log 型) など、500 字を超える / 図表を伴う / 改訂を重ねる文書には必ず使用する。"レポート", "ドキュメント", "資料", "サーベイ", "リサーチ結果", "調査報告", "技術レポート", "HTMLレポート", "応用検討", "選択肢比較", "議論ログ", "review log", "Codex レビュー反復" などのトリガーで発動する。
 ---
 
 # HTML レポート作成ガイド
@@ -18,11 +18,12 @@ sticky TOC / 折りたたみ / 図表並列 / 数式 / コードハイライト�
 
 | 用途 | スターター | 詳細 pattern |
 |---|---|---|
+| 調査報告 (リサーチ・サーベイ・競合調査・ultrasurvey の出力) | [`scripts/research-report-template.html`](scripts/research-report-template.html) | [`patterns/research-report.md`](patterns/research-report.md) |
 | 単発の技術分析 / 応用検討 / 設計説明 / 長めのドキュメント全般 | [`scripts/template.html`](scripts/template.html) | (この SKILL.md の共通骨格で十分) |
 | 議論ログ (外部レビューを取り込み版を重ねる検討、v1→v2→v2.x, Codex 第二視点, Stage-gate) | [`scripts/review-log-template.html`](scripts/review-log-template.html) | [`patterns/review-log.md`](patterns/review-log.md) |
 | ダッシュボード / 比較マトリクスなど他形式 | — | 必要になったら `patterns/` に追加 |
 
-**判断基準:** 別モデル / 同僚レビューを取り込みながら結論や設計を動かすなら議論ログ型、結論が 1 ラウンドで決まるなら汎用型。
+**判断基準:** ウェブや文献を調べて問いに答える報告は必ず調査報告型 (本人がデザインした論文形式)。別モデル / 同僚レビューを取り込みながら結論や設計を動かすなら議論ログ型、それ以外は汎用型。調査報告型は前付け・図1・要旨・出典と確信度で構成し、下の共通ページ構造 (TL;DR・callout・pill) は使わない。
 
 > **用語注意:** ここでの「議論ログ (review-log)」は **外部レビュー (Codex 等) のラウンドを 1 レポート内に取り込んで結論を動かす pattern**。
 > 「HTML の見栄えを磨き直すサイクル」のことではない (それは全レポート共通の作業)。
@@ -36,7 +37,7 @@ sticky TOC / 折りたたみ / 図表並列 / 数式 / コードハイライト�
 | CSS | `<head>` 内の `<style>` にインライン |
 | JavaScript | 本体ロジックはインライン。**KaTeX / Prism は例外** (下記) |
 | 画像 | **D2 SVG と matplotlib SVG は `assets/` 外部参照可** (詳細は §図表) |
-| フォント | system フォントのみ (`system-ui, "Hiragino Sans", "Noto Sans JP", ...`) |
+| フォント | system フォントのみ (`system-ui, "Hiragino Sans", "Noto Sans JP", ...`)。調査報告型だけはデザインで決めた Google Fonts を読み、system フォントを代替に並べる (オフラインでも読める) |
 | フレームワーク | Tailwind / Bootstrap / React 等は使わない。プレーン CSS で書く |
 | 出力 | **1 ファイルのみ** (+ 必要なら `assets/` と `assets/lib/` ディレクトリ) |
 
@@ -160,7 +161,7 @@ TL;DR は **本文確定後に最後に書く**。結論を 1-2 文で、`<stron
 7. **TL;DR を最後に書く** — 結論先出しで上に貼る
 8. **検証 (closing gate — スキップ不可):**
    - **必ず `visual-verify` スキルを最後に実行する** — headless ブラウザで
-     スクリーンショット (ライト / ダーク両方) を撮り、Read で自分の目で
+     スクリーンショット (ライト / ダーク両方。調査報告型は白地のみなのでライトと印刷プレビュー) を撮り、Read で自分の目で
      チェックリスト採点する。「コードから推測して OK」は検証ではない。
      NG が出たら修正 → 再描画 → 再 verify のループを pass まで回す
    - visual-verify のチェック対象: D2/matplotlib SVG が assets/ から描画
@@ -176,7 +177,7 @@ TL;DR は **本文確定後に最後に書く**。結論を 1-2 文で、`<stron
 ## 共通アンチパターン
 
 - **CDN から Tailwind / Bootstrap を読み込む** — ネット断時に壊れる → プレーン CSS
-- **Google Fonts を使う** — 同上 + プライバシー懸念 → system フォント
+- **Google Fonts を使う** — 同上 + プライバシー懸念 → system フォント (調査報告型のデザイン指定の書体は例外)
 - **手書き SVG をインラインで埋める** — ノード重なり / 矢印交差で破綻、保守不能 → D2 を使う
 - **チャートを PNG スクショで貼る** — 解像度・配色・タイポが資料と乖離 → matplotlib SVG
 - **数式を画像 / 等幅 text で書く** — KaTeX で書く (添字・分数・総和が綺麗)
@@ -204,9 +205,11 @@ TL;DR は **本文確定後に最後に書く**。結論を 1-2 文で、`<stron
 | ファイル | 用途 |
 |---|---|
 | [`scripts/template.html`](scripts/template.html) | 汎用スターター (基本 callout + sticky TOC + KaTeX/Prism + 印刷 CSS) |
+| [`scripts/research-report-template.html`](scripts/research-report-template.html) | 調査報告スターター (論文形式の前付け + 出典と確信度 + 文献カード + 検索ログ + A4 二段組の印刷 CSS) |
 | [`scripts/review-log-template.html`](scripts/review-log-template.html) | 議論ログ特化スターター (.codex callout + 12 セクション + v1 badge) |
 | [`scripts/diagram-template.d2`](scripts/diagram-template.d2) | D2 ボイラープレート (theme 200 + 4 classes) |
 | [`scripts/setup-libs.sh`](scripts/setup-libs.sh) | KaTeX/Prism を `docs/assets/lib/` にローカル化する 1-shot スクリプト (air-gap 配布用) |
+| [`patterns/research-report.md`](patterns/research-report.md) | 調査報告レポートの構成、出典と確信度、参考文献、書体と色 |
 | [`patterns/review-log.md`](patterns/review-log.md) | 議論ログ (外部レビュー取り込み) レポートの作り方 |
 | [`reference/d2-diagrams.md`](reference/d2-diagrams.md) | D2 詳細 (layout engine, HTML 埋込) |
 | [`reference/charts-and-plots.md`](reference/charts-and-plots.md) | matplotlib SVG での定量データ可視化 |

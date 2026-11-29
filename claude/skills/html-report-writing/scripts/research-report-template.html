@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[題目]</title>
+<!-- 調査報告型 (patterns/research-report.md)。書体はデザインで決めたもの。読めないときは後ろに並べた system フォントで表示する -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inconsolata:wght@400;600&family=Libertinus+Sans:wght@400;700&family=Libertinus+Serif:ital,wght@0,400;0,700;1,400&family=Noto+Serif+JP:wght@400;700&family=Zen+Kaku+Gothic+Antique:wght@400;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Color+Emoji&display=swap">
+<style>
+:root{
+  --ink:#161616; --muted:#4A4A48; --cite:#5B2E9E; --cite-hover:#3E1D70; --warn:#A34A00;
+  --hi:#1E6B3A; --mid:#8A5A00; --lo:#B3261E; --lo-bg:#FCEDEA; --mark:#FFE7A0;
+  --fig-bg:#F7F6F3; --fig-box:#E8E5DE; --fig-line:#8C8A84; --rule:#D9D6CF;
+  --serif:"Libertinus Serif","Noto Serif JP","Hiragino Mincho ProN","Yu Mincho",serif;
+  --sans:"Libertinus Sans","Zen Kaku Gothic Antique","Hiragino Sans","Yu Gothic",sans-serif;
+  --mono:"Inconsolata","Zen Kaku Gothic Antique",ui-monospace,monospace;
+  --emoji:"Noto Color Emoji","Apple Color Emoji","Segoe UI Emoji",sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-padding-top:80px}
+body{margin:0;background:#fff;color:var(--ink);font-family:var(--serif);font-kerning:normal;line-break:strict;text-spacing-trim:trim-start;text-autospace:normal}
+a{color:var(--cite)} a:hover{color:var(--cite-hover)}
+.sans{font-family:var(--sans)} .mono{font-family:var(--mono)}
+.emo{font-family:var(--emoji);font-weight:400;font-style:normal}
+.wrap{max-width:1360px;margin:0 auto;padding:48px max(20px,4%) 0}
+.lbl{font-family:var(--sans);font-size:12px;line-height:1.5;letter-spacing:.12em;color:var(--muted)}
+
+/* 前付け */
+.series{padding-right:112px;font-family:var(--sans);font-size:13px;line-height:1.5;letter-spacing:.08em;color:var(--muted)}
+h1{margin:12px 0 0;font-family:var(--sans);font-size:34px;line-height:1.35;font-weight:700;letter-spacing:.01em;text-wrap:balance}
+.subtitle{margin-top:6px;font-family:var(--sans);font-size:18px;line-height:1.5;color:var(--muted)}
+.meta{margin-top:28px;padding:16px 0;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:16px 32px;font-family:var(--sans);font-size:14px;line-height:1.6}
+.meta>div{display:flex;flex-direction:column;gap:4px;align-items:flex-start}
+.meta .who b{letter-spacing:.06em}
+.meta .role{color:var(--muted)}
+.status{border:1px solid var(--ink);padding:1px 8px}
+.abstract{margin-top:36px;display:flex;flex-direction:column;gap:8px}
+.abstract>div{font-family:var(--sans);font-size:16.5px;line-height:1.9;text-wrap:pretty}
+.keys{margin:24px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:16px 32px;font-family:var(--sans);font-size:14px;line-height:1.7}
+.keys dt{font-weight:700} .keys dd{margin:2px 0 0}
+.keys .note{grid-column:1/-1;color:var(--muted)}
+
+/* 本文 */
+main{margin-top:8px}
+main p{margin:0 0 1em;font-size:17px;line-height:1.9;text-wrap:pretty}
+main ul,main ol.list{margin:0 0 1em;padding-left:1.4em;font-size:17px;line-height:1.9}
+h2{margin:56px 0 14px;padding-top:14px;border-top:1px solid var(--ink);font-family:var(--sans);font-size:22px;line-height:1.4;font-weight:700;letter-spacing:.02em}
+h3{margin:28px 0 8px;font-family:var(--sans);font-size:18px;line-height:1.5;font-weight:700}
+.n{display:inline-block;min-width:1.6em;font-family:var(--sans)}
+h3 .n{min-width:2.4em}
+h2 .n.app{min-width:3.4em}
+.run{font-family:var(--sans);font-weight:700;margin-right:.4em}
+
+/* 出典・確信度・要確認 */
+.cite{text-decoration:none;white-space:nowrap;color:var(--cite)}
+.cite:hover{text-decoration:underline}
+.cf,.flag{display:inline-flex;align-items:center;gap:2px;margin:0 2px 0 4px;font-family:var(--sans);font-size:14px;line-height:1.2;font-weight:700;white-space:nowrap}
+.flag{color:var(--warn)}
+.hl{-webkit-box-decoration-break:clone;box-decoration-break:clone}
+body.hl-on .hl{background:var(--mark)}
+
+/* 図表 */
+figure{margin:28px 0;display:flex;flex-direction:column;gap:12px}
+.fig-body{background:var(--fig-bg);padding:32px 24px;overflow-x:auto;text-align:center}
+.fig-body img{max-width:100%;height:auto}
+.cap,caption{font-family:var(--sans);font-size:14px;line-height:1.7;text-align:left}
+.cap b,caption b{margin-right:.6em}
+.tbl-wrap{overflow-x:auto;margin:24px 0}
+.tbl{border-collapse:collapse;width:100%;font-family:var(--sans);font-size:14px;line-height:1.6}
+.tbl caption{caption-side:top;padding-bottom:8px}
+.tbl thead th{text-align:left;font-weight:700;padding:6px 10px;border-top:1.5px solid var(--ink);border-bottom:1px solid var(--ink);vertical-align:bottom}
+.tbl td{padding:6px 10px;vertical-align:top;text-align:left}
+.tbl tbody tr:last-child td{border-bottom:1.5px solid var(--ink)}
+.tbl:has(tfoot) tbody tr:last-child td{border-bottom:1px solid var(--ink)}
+.tbl tfoot td{padding:6px 10px;border-bottom:1.5px solid var(--ink);font-weight:700}
+.num{text-align:right;font-variant-numeric:tabular-nums}
+
+/* 参考文献 */
+.refkey{display:flex;flex-wrap:wrap;column-gap:16px;row-gap:4px;margin:0 0 12px;font-family:var(--sans);font-size:14px;line-height:1.6;color:var(--muted)}
+.refkey span{white-space:nowrap}
+.refs{list-style:none;margin:0;padding:0;font-size:14.5px;line-height:1.7}
+.refs li{margin:0 0 6px;padding:4px 8px 4px 34px;text-indent:-26px;overflow-wrap:anywhere}
+.refs li[data-grade="unverified"]{background:var(--lo-bg)}
+.refs .mk{display:inline-block;width:26px;text-indent:0}
+.tag{font-family:var(--sans);font-weight:700;white-space:nowrap}
+.tag.hi{color:var(--hi)} .tag.mid{color:var(--mid)} .tag.lo{color:var(--lo)}
+
+/* 目次と検証の補助 (右上のボタンで開く) */
+.toc-btn{position:fixed;top:16px;right:16px;z-index:20;min-height:44px;display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border:1px solid var(--ink);background:#fff;color:var(--ink);font-family:var(--sans);font-size:14px;font-weight:700;cursor:pointer;box-shadow:0 2px 8px rgba(22,22,22,.12)}
+#toc-panel{position:fixed;inset:72px 16px auto auto;margin:0;width:320px;max-width:calc(100% - 32px);max-height:75vh;overflow-y:auto;background:#fff;color:var(--ink);border:1px solid var(--ink);box-shadow:0 8px 24px rgba(22,22,22,.16);padding:16px 20px 20px;font-family:var(--sans);font-size:14px;line-height:1.6}
+#toc-panel:is(:popover-open,.\:popover-open){display:flex;flex-direction:column;gap:16px}
+.toc ol{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.toc a{display:flex;align-items:center;min-height:40px;color:var(--ink);text-decoration:none}
+.toc a:hover{color:var(--cite);text-decoration:underline}
+.aid{border-top:1px solid var(--ink);padding-top:14px;display:flex;flex-direction:column;gap:12px}
+.aid button{min-height:44px;padding:8px 14px;border:1px solid var(--ink);background:#fff;color:var(--ink);font-family:var(--sans);font-size:14px;font-weight:700;text-align:left;cursor:pointer}
+.aid button[aria-pressed="true"]{background:var(--ink);color:#fff}
+.legend{display:flex;flex-wrap:wrap;gap:4px 12px}
+.legend .cf,.legend .flag{margin:0}
+
+/* 出典にポインタを重ねたときの文献カード (script が参考文献から作る) */
+#cite-card{position:absolute;z-index:30;width:360px;max-width:calc(100vw - 32px);padding:12px 14px;background:#fff;border:1px solid var(--ink);box-shadow:0 8px 24px rgba(22,22,22,.16);font-size:14px;line-height:1.65;text-align:left}
+#cite-card[hidden]{display:none}
+#cite-card.lo{background:var(--lo-bg)}
+#cite-card .ph{display:flex;align-items:center;gap:6px;margin-bottom:6px;font-family:var(--sans);font-size:13px;line-height:1.4}
+#cite-card .pj{display:block;margin-top:8px;padding-top:8px;border-top:1px solid var(--rule);font-family:var(--sans);font-size:13px}
+
+footer{margin-top:80px;border-top:1px solid var(--ink)}
+footer .wrap{padding-top:20px;padding-bottom:48px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;font-family:var(--sans);font-size:13px;line-height:1.6;color:var(--muted)}
+footer .colophon{font-family:"Libertinus Serif",serif;font-style:italic}
+
+/* 印刷版: A4 二段組 */
+@page{size:A4;margin:17mm 17mm 20mm}
+@media print{
+  .toc-btn,#toc-panel,#cite-card,.keys .note,.screen-only{display:none!important}
+  .wrap{max-width:none;padding:0}
+  h1{font-size:20pt} .subtitle{font-size:11pt}
+  .meta,.keys{font-size:9pt} .abstract>div{font-size:9.5pt;line-height:1.6}
+  .fig-body{padding:12px}
+  main{columns:2;column-gap:6mm}
+  main p,main ul,main ol.list{font-size:10pt;line-height:1.6;text-align:justify;text-indent:1em}
+  main ul,main ol.list{text-indent:0}
+  h2{font-size:10pt;margin:12px 0 4px;padding-top:0;border-top:0;break-after:avoid}
+  h3{font-size:10pt;margin:8px 0 2px;break-after:avoid}
+  figure,.tbl-wrap{break-inside:avoid}
+  figure.wide,.tbl-wrap.wide{column-span:all}
+  .tbl,.cap,caption,.refs,.refkey{font-size:9pt}
+  .cf,.flag{font-size:9pt}
+  footer{margin-top:16px} footer .wrap{font-size:8pt}
+}
+</style>
+</head>
+<body>
+
+<button type="button" class="toc-btn" popovertarget="toc-panel" aria-expanded="false"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg><span class="toc-label">目次</span></button>
+<div id="toc-panel" popover>
+  <nav class="toc" aria-label="目次">
+    <span class="lbl">目次</span>
+    <ol>
+      <!-- 本文の h2 と一対一で並べる -->
+      <li><a href="#sec-1"><span class="n">1</span>はじめに</a></li>
+      <li><a href="#sec-2"><span class="n">2</span>[本論の節]</a></li>
+      <li><a href="#sec-limits"><span class="n">3</span>限界</a></li>
+      <li><a href="#sec-conclusion"><span class="n">4</span>結論</a></li>
+      <li><a href="#sec-gen"><span class="n"></span>生成の記録</a></li>
+      <li><a href="#sec-refs"><span class="n"></span>参考文献</a></li>
+      <li><a href="#app-a"><span class="n">A</span>検索ログ</a></li>
+      <li><a href="#app-b"><span class="n">B</span>確信度と出典の表記</a></li>
+    </ol>
+  </nav>
+  <div class="aid">
+    <span class="lbl">検証の補助</span>
+    <div>確信度が「中」以下の記述と、要確認の記述を本文中で強調できる。</div>
+    <button type="button" id="hl-toggle" aria-pressed="false">検証が必要な記述を強調する</button>
+    <div class="legend">
+      <span class="cf"><span class="emo">🟢</span>高</span>
+      <span class="cf"><span class="emo">🟡</span>中</span>
+      <span class="cf"><span class="emo">🔴</span>低</span>
+      <span class="flag"><span class="emo">❓</span>要確認</span>
+    </div>
+    <a href="#sec-refs">原文未確認の参考文献　<span id="unverified-count">0</span>件</a>
+  </div>
+</div>
+
+<div class="wrap">
+<header>
+  <div class="series">AIリサーチ報告書 RR-[YYYY-MMDD-NN]<span class="screen-only">　·　画面版</span></div>
+  <h1>[題目。結論か問いが分かる日本語]</h1>
+  <div class="subtitle">[English title]</div>
+
+  <div class="meta">
+    <div><span class="lbl">著者</span><span class="who"><b>[MODEL NAME]</b>, Anthropic<span class="role">　調査・執筆</span><br><b>[監修者]</b><span class="role">　依頼・監修</span></span></div>
+    <div><span class="lbl">状態</span><span class="status">草稿（監修待ち）</span></div>
+    <div><span class="lbl">生成日</span><span>[YYYY-MM-DD]</span></div>
+    <div><span class="lbl">実行条件</span><span>[モデル名]<br>ウェブ検索 [N]件、検索結果 [N]件を確認、出典 [N]件を採用</span></div>
+  </div>
+
+  <figure class="wide">
+    <div class="fig-body">
+      <!-- 図1。結論を一枚で描けるならそれを、描けなければ結論に至った論理の構造を描く。editorial-diagrams で作り assets/ に置く -->
+      <a href="assets/[YYYY-MM-DD_topic]-fig1.svg"><img src="assets/[YYYY-MM-DD_topic]-fig1.svg" alt="[図1の内容を一文で]"></a>
+    </div>
+    <figcaption class="cap"><b>図 1.</b>[本文を読まなくても分かる説明文。何を描いた図で、どう読むかまで書く]</figcaption>
+  </figure>
+
+  <section class="abstract">
+    <span class="lbl">要旨</span>
+    <div>[最初の1〜2文で、読み手の判断を動かす一点を言い切る。次にそれが成り立たなくなる条件、続けて一番効く根拠を2〜3個。300〜600字]</div>
+  </section>
+
+  <dl class="keys">
+    <div><dt>調査の問い</dt><dd>[問いを一文で。読み手が次に何を決めるかが分かるように]</dd></div>
+    <div><dt>キーワード</dt><dd>[語]、[語]、[語]</dd></div>
+    <div><dt>引用形式</dt><dd>Claude. [YYYY]. [題目]. AIリサーチ報告書 RR-[YYYY-MMDD-NN]. [監修者] 監修.</dd></div>
+    <div class="note">目次と検証の補助は、画面右上の「目次」から開く。出典にポインタを重ねると文献の詳細が開く。</div>
+  </dl>
+</header>
+
+<main>
+
+<h2 id="sec-1"><span class="n">1</span>はじめに</h2>
+<!-- 小見出しを立てず、ひと続きの文章で書く。背景と課題、考えられる解決の方向、本稿の結論の順が基本。結論が複数あれば文章で述べ、それぞれに本論の節へのリンクを添える -->
+<p>背景と課題を書く。記述には出典を添える [<a class="cite" href="#ref-example-primary">Author 2026</a>]。</p>
+<p>[本稿の結論。それぞれ本論の該当節を添える（<a href="#sec-2">§2</a>）。最後に以下の構成を一文で]</p>
+
+<h2 id="sec-2"><span class="n">2</span>[中身が分かる節の題]</h2>
+<h3><span class="n">2.1</span>[小見出し]</h3>
+<p>確かな記述には出典と確信度を付ける [<a class="cite" href="#ref-example-primary">Author 2026</a>]<span class="cf" role="img" aria-label="確信度 高"><span class="emo">🟢</span>高</span>。</p>
+<p><span class="hl">確信度が中以下の記述は確信度まで含めて .hl で包む [<a class="cite" href="#ref-example-secondary">著者 2024</a>]<span class="cf" role="img" aria-label="確信度 中"><span class="emo">🟡</span>中</span></span>。</p>
+<p><span class="hl">出典を見つけられなかった記述には確信度を付けず、要確認とする<span class="flag"><span class="emo">❓</span>要確認</span></span>。</p>
+
+<div class="tbl-wrap">
+<table class="tbl">
+  <caption><b>表 1.</b>[表の説明文。表は上に置く]</caption>
+  <thead><tr><th>[列]</th><th>[列]</th></tr></thead>
+  <tbody>
+    <tr><td>[値]</td><td>[値]</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h2 id="sec-limits"><span class="n">3</span>限界</h2>
+<p>[結論が崩れる条件、調べられなかった範囲、確信度の限界]</p>
+<p>本稿で確信度を「中」以下とした記述、および要確認とした記述は次のとおりである。</p>
+<ul>
+  <li>[記述の要約]（<a href="#sec-2">§2.1</a>）<span class="cf" role="img" aria-label="確信度 中"><span class="emo">🟡</span>中</span></li>
+  <li>[記述の要約]（<a href="#sec-2">§2.1</a>）<span class="flag"><span class="emo">❓</span>要確認</span></li>
+</ul>
+
+<h2 id="sec-conclusion"><span class="n">4</span>結論</h2>
+<p>[問いへの答えを短く]</p>
+<p>最初にやることは次のとおりである。</p>
+<ol class="list">
+  <li>[読み手が自分の環境で次にやること]</li>
+</ol>
+
+<h2 id="sec-gen">生成の記録</h2>
+<p>本稿の本文、図、表は[モデル名]が作成した。検索は付録Aに記した[N]件で、記述はまだ監修者の確認を経ていない。</p>
+
+<h2 id="sec-refs">参考文献</h2>
+<div class="refkey"><span><span class="emo">📗</span> 一次資料の原文を確認</span><span><span class="emo">📙</span> 二次資料で確認</span><span><span class="emo">📕</span> 原文未確認</span></div>
+<!-- 著者の姓のアルファベット順、和文は五十音順で後ろ。data-grade は primary / secondary / unverified のどれか -->
+<ol class="refs">
+  <li id="ref-example-primary" data-grade="primary"><span class="mk emo" role="img" aria-label="一次資料の原文を確認">📗</span><span class="ref-body">[Author]. [YYYY]. <i>[Title]</i>. [Publisher]. <a class="mono" href="https://example.com/">https://example.com/</a>（参照 [YYYY-MM-DD]）</span> <span class="tag hi">［一次］</span></li>
+  <li id="ref-example-unverified" data-grade="unverified"><span class="mk emo" role="img" aria-label="原文未確認">📕</span><span class="ref-body">[Author]. [YYYY]. <i>[Title]</i>. [Publisher].</span> <span class="tag lo">［書誌のみ確認］</span></li>
+  <li id="ref-example-secondary" data-grade="secondary"><span class="mk emo" role="img" aria-label="二次資料で確認">📙</span><span class="ref-body">[著者]. [YYYY]. [題]. [掲載先].（参照 [YYYY-MM-DD]）</span> <span class="tag mid">［二次］</span></li>
+</ol>
+
+<h2 id="app-a"><span class="n app">付録A</span>検索ログ</h2>
+<p>本稿の調査で実行した検索の記録である。「採用」は参考文献に載せた出典、「照合のみ」は記述の照合に用いたが参考文献には載せなかった出典を示す。</p>
+<div class="tbl-wrap wide">
+<table class="tbl">
+  <caption><b>表 A1.</b>検索の記録</caption>
+  <thead><tr><th style="width:48px">#</th><th>検索語</th><th class="num" style="width:60px">結果</th><th style="width:240px">採用</th><th style="width:240px">照合のみ</th></tr></thead>
+  <tbody>
+    <tr><td class="mono">Q1</td><td class="mono">[検索語]</td><td class="num">[N]</td><td>[Author YYYY]</td><td>[なし]</td></tr>
+  </tbody>
+  <tfoot><tr><td></td><td>計 [N]件</td><td class="num">[N]</td><td>[N]件</td><td></td></tr></tfoot>
+</table>
+</div>
+
+<h2 id="app-b"><span class="n app">付録B</span>確信度と出典の表記</h2>
+<p>本文の主要な記述には、文末に出典（著者年方式）と確信度を置く。確信度は出典の数と種類から判定する目安で、記述の正しさを保証しない。確信度はエージェントが付け、監修者が確かめる。</p>
+<div class="tbl-wrap">
+<table class="tbl">
+  <caption><b>表 B1.</b>確信度の判定の目安</caption>
+  <thead><tr><th style="width:120px">表記</th><th>判定の目安</th></tr></thead>
+  <tbody>
+    <tr><td><span class="cf" style="margin:0"><span class="emo">🟢</span>高</span></td><td>独立した複数の出典が一致し、うち1件以上が一次資料である</td></tr>
+    <tr><td><span class="cf" style="margin:0"><span class="emo">🟡</span>中</span></td><td>一次資料が1件のみ、または信頼できる二次資料どうしが一致する</td></tr>
+    <tr><td><span class="cf" style="margin:0"><span class="emo">🔴</span>低</span></td><td>二次資料が1件のみ、または出典の間に食い違いがある</td></tr>
+    <tr><td><span class="flag" style="margin:0"><span class="emo">❓</span>要確認</span></td><td>出典を見つけられなかった記述。確信度は付けない</td></tr>
+  </tbody>
+</table>
+</div>
+
+</main>
+</div>
+
+<footer>
+  <div class="wrap">
+    <span class="colophon">Agent Research Report RR-[YYYY-MMDD-NN] · Generated [YYYY-MM-DD] · Draft, not yet reviewed</span>
+    <span>本報告書は[モデル名]が調査・執筆した草稿であり、[監修者]による確認を経ていない。</span>
+  </div>
+</footer>
+
+<div id="cite-card" hidden></div>
+
+<script>
+(() => {
+  // 目次: ボタンの表記と aria-expanded をパネルの開閉に合わせ、項目を押したら閉じる
+  const btn = document.querySelector('.toc-btn');
+  const panel = document.getElementById('toc-panel');
+  panel.addEventListener('toggle', (e) => {
+    const open = e.newState === 'open';
+    btn.setAttribute('aria-expanded', String(open));
+    btn.querySelector('.toc-label').textContent = open ? '閉じる' : '目次';
+  });
+  panel.querySelectorAll('a[href^="#"]').forEach((a) => a.addEventListener('click', () => panel.hidePopover()));
+
+  // 検証が必要な記述の強調
+  const hl = document.getElementById('hl-toggle');
+  hl.addEventListener('click', () => {
+    const on = document.body.classList.toggle('hl-on');
+    hl.setAttribute('aria-pressed', String(on));
+    hl.textContent = on ? '強調を解除する' : '検証が必要な記述を強調する';
+  });
+
+  document.getElementById('unverified-count').textContent =
+    document.querySelectorAll('.refs li[data-grade="unverified"]').length;
+
+  // 出典カード: 参考文献の項目を写して出す。本文側は <a class="cite" href="#ref-..."> だけ書けばよい
+  const GRADE = {
+    primary: ['📗', '一次資料の原文を確認', 'hi'],
+    secondary: ['📙', '二次資料で確認', 'mid'],
+    unverified: ['📕', '原文未確認', 'lo'],
+  };
+  const card = document.getElementById('cite-card');
+  let timer;
+  const hide = () => { timer = setTimeout(() => { card.hidden = true; }, 200); };
+  const show = (a) => {
+    const li = document.getElementById(decodeURIComponent(a.hash.slice(1)));
+    if (!li) return;
+    clearTimeout(timer);
+    const [emoji, label, cls] = GRADE[li.dataset.grade] || GRADE.unverified;
+    const head = document.createElement('div');
+    head.className = 'ph';
+    head.innerHTML = `<span class="emo">${emoji}</span><span class="tag ${cls}">${label}</span>`;
+    const jump = document.createElement('a');
+    jump.className = 'pj';
+    jump.href = a.hash;
+    jump.textContent = '参考文献の項目へ';
+    card.replaceChildren(head, li.querySelector('.ref-body').cloneNode(true), jump);
+    card.classList.toggle('lo', li.dataset.grade === 'unverified');
+    card.hidden = false;
+    const r = a.getBoundingClientRect();
+    const vw = document.documentElement.clientWidth;
+    const left = Math.max(16, Math.min(r.left, vw - card.offsetWidth - 16));
+    card.style.left = `${left + window.scrollX}px`;
+    card.style.top = `${r.bottom + window.scrollY + 6}px`;
+  };
+  document.querySelectorAll('a.cite').forEach((a) => {
+    a.addEventListener('mouseenter', () => show(a));
+    a.addEventListener('focus', () => show(a));
+    a.addEventListener('mouseleave', hide);
+    a.addEventListener('blur', hide);
+  });
+  card.addEventListener('mouseenter', () => clearTimeout(timer));
+  card.addEventListener('mouseleave', hide);
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') card.hidden = true; });
+})();
+</script>
+</body>
+</html>

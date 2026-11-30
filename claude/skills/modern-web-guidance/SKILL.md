@@ -6,7 +6,7 @@ description: |
   DO NOT trigger for: backend (SQL, ORMs, API routes), infra/scripts (CI/CD, Docker, Actions, Python/Go, Git), or tooling/trivial (Vite, tsconfig, ESLint, tests, copy/renames, 3P docs), etc.
 ---
 
-<!-- Generated from modern-web-guidance@1.0.1 by nanokit tools/modern-web-guidance/sync-skill.sh. Do not edit; re-run the script. -->
+<!-- Generated from modern-web-guidance@1.0.2 by nanokit tools/modern-web-guidance/sync-skill.sh. Do not edit; re-run the script. -->
 
 # Modern Web Guidance
 
@@ -22,7 +22,7 @@ Run `modern-web-guidance` (the nanokit wrapper on PATH) using a **2–5 word act
 - **Example**: Search `"light dismiss dialog"` or `"responsive data table"`, **not** `"dialog"` (too terse), `"responsive table dark mode"` (compound — split into two searches), or `"close React settings modal on outside click"` (framework/app noise).
 
 ```sh
-modern-web-guidance search "<query>" --skill-version 2026_11_10-47b4c80e
+modern-web-guidance search "<query>" --skill-version 2026_11_16-268fb9ea
 ```
 
 > **Note**: Returns `[{ "id", "description" }, ...]`. Judge results by their `description` fields:
@@ -32,7 +32,7 @@ modern-web-guidance search "<query>" --skill-version 2026_11_10-47b4c80e
 
 ### Step 2. Retrieve Best Practices
 
-Once you have relevant `id`(s) from the search results, call `retrieve` to get the full guide(s)—including both specific use-case guides that match your task and any broader discipline guide (e.g., `html`, `css`, `forms`, `accessibility`, `color`, `performance`, `security`) that applies. You can pass multiple IDs separated by commas.
+Once you have relevant `id`(s) from the search results, call `retrieve` to get the full guide(s)—including both specific use-case guides that match your task and any broader discipline guide (e.g., `html`, `css`, `js`, `forms`, `accessibility`, `color`, `performance`, `security`) that applies. You can pass multiple IDs separated by commas.
 
 ```sh
 modern-web-guidance retrieve "<id>"

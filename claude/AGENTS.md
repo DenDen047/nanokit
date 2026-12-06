@@ -14,7 +14,7 @@
 
 Max プランなので画像認識を惜しまない。**UI・図・ブラウザ画面・生成画像 (プロット/SVG/PDF 含む) に触れたら、完了を宣言する前に必ずスクリーンショットを撮って `Read` で自分の目で確認する。**コードからの推測で済ませず、崩れ・はみ出し・重なり・コントラスト不足・見切れを見て、NG なら直して再確認する。
 
-- フロントエンド編集・プロット生成・ブラウザ操作の後は `PostToolUse` hook (`vision-reminder.sh`) が促す。
+- フロントエンド編集とプロット生成の後は `PostToolUse` hook (`vision-reminder.sh`) が促す。
 - 明示的に確認したいときは `/visual-verify <url|file>` でスクショ→チェックリスト採点。
 - SVG/PDF は Vision が直接読めない → PNG 化してから `Read`。
 - 人物3D再構成・生成の比較報告では、定量指標に加えて固定定性ケース X-Humans `00039/train/Take4/f00063` を全比較条件で必ず出す。比較図・3D viewer・SyncHuman 外部 baseline・provenance の手順は `qualitative-3d-evaluation` skill に従う。

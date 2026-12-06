@@ -56,7 +56,7 @@ flowchart TB
     start -->|"5 つの MCP ランチャを起動 (冪等)"| mcp["常駐 MCP サーバ :8321 - :8325"]
     start --> work["ツール実行ループ<br/>(Edit / Bash / MCP ...)"]
 
-    work -->|"PostToolUse : 編集 / 画像 / ブラウザ"| vis["vision-reminder.sh<br/>スクショ目視を促す"]
+    work -->|"PostToolUse : 編集 / 画像"| vis["vision-reminder.sh<br/>スクショ目視を促す"]
     work --> endh["SessionEnd"]
 
     endh -->|"SessionEnd (無音)"| mem["memory-extract.sh<br/>裏で claude -p が抽出"]
@@ -78,7 +78,7 @@ flowchart TB
 
 Max プランの画像認識を惜しまない方針。**UI・図・ブラウザ画面・生成画像（プロット/SVG/PDF 含む）に触れたら、完了宣言の前に必ずスクショ→`Read` で目視**する。
 
-- フロントエンド編集・プロット生成・ブラウザ操作の後に `PostToolUse` フック (`vision-reminder.sh`) がリマインダを注入。
+- フロントエンド編集とプロット生成の後に `PostToolUse` フック (`vision-reminder.sh`) がリマインダを注入。
 - 明示確認は `/visual-verify <url|file>` skill（スクショ→チェックリスト採点）。
 - SVG/PDF は Vision が直接読めない → PNG 化してから `Read`。
 - 発火台帳: `~/.claude/debug/vision-reminder.log`。
@@ -150,7 +150,6 @@ flowchart TB
 | `SessionStart` | `*` | `zotero` / `workspace-personal` / `workspace-hdt` / `workspace-work` / `scrapling` の各 `*-server.sh start` | 常駐 MCP を冪等起動 | 不可視（出力無視） |
 | `PreToolUse` | `Bash` | `orca-tab-worktree-guard.py` | Orca のブラウザを `--worktree` なしで開く呼び出しを止め、この会話のワークスペースの指定を教える (省くと画面で選ばれている別のワークスペースに開く) | exit 2 で差し戻し |
 | `PostToolUse` | `Write\|Edit\|MultiEdit\|Bash` | `vision-reminder.sh` | 編集・プロット後にスクショ目視を促す | system-reminder（クールダウン付） |
-| `PostToolUse` | `mcp__claude-in-chrome__navigate\|mcp__playwright__browser_navigate` | `vision-reminder.sh` | ブラウザ遷移後にスクショ目視を促す (Orca の内蔵ブラウザは `Bash` の matcher 側で拾う) | 同上 |
 | `SessionEnd` | `*` | `memory-extract.sh` | 個人メモリへ無音抽出（detached `claude -p`） | **完全に不可視** |
 
 補足:

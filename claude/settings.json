@@ -133,16 +133,6 @@
             "timeout": 5
           }
         ]
-      },
-      {
-        "matcher": "mcp__claude-in-chrome__navigate|mcp__playwright__browser_navigate",
-        "hooks": [
-          {
-            "type": "command",
-            "command": "bash ~/.claude/scripts/vision-reminder.sh",
-            "timeout": 5
-          }
-        ]
       }
     ],
     "SessionEnd": [

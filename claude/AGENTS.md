@@ -2,7 +2,7 @@
 
 ## このファイルについて
 
-原本は `<nanokit>/claude/CLAUDE.md`。配布の仕組みと編集手順は nanokit リポジトリの `CLAUDE.md` を参照する。
+原本は `<nanokit>/claude/AGENTS.md`。Claude Code は `~/.claude/CLAUDE.md`、Codex は `~/.codex/AGENTS.md`、Antigravity は `~/.gemini/config/AGENTS.md` という symlink 経由で読む。配布の仕組みと編集手順は nanokit リポジトリの `AGENTS.md` を参照する。
 
 共有 skill では利用中のクライアントに実在する tool を選ぶ。Claude Code plugin や account-level Connector にしかない tool を Codex や Antigravity 側で推測して呼ばず、代替 adapter が無ければ利用不能と明示する。組織固有の `workspace-hdt` / `workspace-personal` / `workspace-work` は Codex や Antigravity の user scope へ入れず、claude-settings の project adapter で認証境界を保つ。
 
@@ -84,7 +84,7 @@ Vivaldi は本人が名指しで頼んだときだけ使う。
 
 ## 参照すべき情報源
 
-- CLAUDE.md を編集する時
+- AGENTS.md や CLAUDE.md を編集する時
   - https://code.claude.com/docs/en/best-practices
   - https://nyosegawa.com/posts/harness-engineering-best-practices-2026/
 - Google プロダクト (Cloud / Ads / Analytics / Android / Flutter / Firebase …) の API・CLI・SDK を扱う時
@@ -103,7 +103,7 @@ Vivaldi は本人が名指しで頼んだときだけ使う。
 
 - 点検と相談 (上の表) は、Orca の中でもこの表の経路を使う。Codex を読むだけの制限付きで軽く動かせるため。`orchestration` skill の「Codex にレビューさせて報告させる」もこちらで受ける。
 - 長い実装を Codex に任せるとき、または本人が Codex の作業を見たい・途中で口を出したいときは、Orca の中なら `orchestration` skill で Codex を Orca の作業者として立てる。作業者の Codex は Orca が承認も隔離も外して起動するので、任せる範囲を作業者への指示に明記する。
-- 両経路とも `~/.codex/config.toml` を継承する (モデル・effort・approval_policy の**単一ソース**。呼び出し側で上書きしない)。編集元と反映手順は nanokit の `CLAUDE.md` を参照。
+- 両経路とも `~/.codex/config.toml` を継承する (モデル・effort・approval_policy の**単一ソース**。呼び出し側で上書きしない)。編集元と反映手順は nanokit の `AGENTS.md` を参照。
 - **review gate (`/codex:setup --enable-review-gate`) は使わない** — Stop フックの自動ループが usage を急速消費するため。明示ループは `/lgtm-loop`。
 - 自然文「GPT にレビューして」の受け皿は `codex-review` skill (誘導シム)。プラグインコマンドは `disable-model-invocation` で Claude からは起動できず、必要時は companion script を直接叩く。
 

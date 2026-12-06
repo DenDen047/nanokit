@@ -2,7 +2,7 @@
 
 このディレクトリ (`claude/`) は、単なる設定の置き場ではなく **「Claude Code を自分専用にパーソナライズし、複数アカウント・複数プロジェクトを横断して働かせる」ための1つのシステム**になっている。本書はその全体像を1枚で把握するための地図。
 
-> 個々の運用手順・トラブルシュートは重複させない。詳細は [`CLAUDE.md`](./CLAUDE.md) の各 runbook を参照。
+> 個々の運用手順・トラブルシュートは重複させない。詳細は [`AGENTS.md`](./AGENTS.md) の各 runbook を参照。
 
 ## 何を実現しているか — 3本柱
 
@@ -92,7 +92,7 @@ Max プランの画像認識を惜しまない方針。**UI・図・ブラウザ
 |---|---|---|---|
 | **① グローバル個人メモリ** | `~/.config/claude-memory/personal/` | `SessionEnd` フック → headless `claude -p`（無音・detached） | `CLAUDE.md` の `@import` で全プロジェクトに読み込み |
 | **② プロジェクト固有メモリ** | 各プロジェクトの `memory/` | ネイティブ auto-memory（無音追記） | そのプロジェクトのみ |
-| **③ CLAUDE.md への昇格** | `claude/CLAUDE.md` | 人手 | 確定した好みだけ恒久ルール化 |
+| **③ AGENTS.md への昇格** | `claude/AGENTS.md` | 人手 | 確定した好みだけ恒久ルール化 |
 
 ①の抽出範囲は **網羅的な人物プロファイル**（思考・推論スタイル / コミュニケーション流儀 / 趣味・関心 / 美的嗜好 / 価値観・優先順位 / 専門性 / ツール・ワークフロー / 目標・方向性 / 一緒に働く人 / 振る舞いの修正）。**唯一のハード除外は認証情報**（パスワード・API キー・トークン等）。プロンプトの実体は [`scripts/memory-extract.sh`](./scripts/memory-extract.sh) 内。
 
@@ -181,7 +181,7 @@ flowchart TB
 
 ```
 claude/
-├── CLAUDE.md            # グローバル指示 + 各 MCP 運用 runbook（権威ある詳細はここ）
+├── AGENTS.md            # グローバル指示 + 各 MCP 運用 runbook（権威ある詳細はここ）
 ├── README.md            # Skills / Commands / Sub-agents の概念整理
 ├── ARCHITECTURE.md      # 本書（システム全体像）
 ├── settings.json        # hooks / env / permissions / model / plugins
@@ -228,13 +228,13 @@ claude/
 | 上流の一括更新 (`nanokit upgrade`) | `tail ~/.local/state/nanokit-upgrade/upgrade.log` / 失敗の残り `~/.local/state/nanokit-upgrade/failed.txt` |
 | symlink 健全性 | `readlink ~/.claude/settings.json`（→ nanokit を指せば OK） |
 
-> `~/.claude/settings.json` が通常ファイル化したら、`CLAUDE.md` の「symlink 破壊からの復旧」手順で `rm` → `dotter deploy`。
+> `~/.claude/settings.json` が通常ファイル化したら、`AGENTS.md` の「symlink 破壊からの復旧」手順で `rm` → `dotter deploy`。
 
 ---
 
 ## 8. もっと詳しく
 
 - **マルチアカウント／クライアント振り分けのマスター**: [`claude-settings`](https://github.com/DenDen047/claude-settings)（private）— 各クライアントの `templates/`・`deploy.sh`・direnv `.envrc`・`CLAUDE_CONFIG_DIR` 隔離。nanokit と対になる片割れ。
-- **運用 runbook（権威ある詳細）**: [`CLAUDE.md`](./CLAUDE.md)（シンボリックリンク構造 / 環境管理ポリシー / MCP 運用の原則）と [`../specs/mcp-operations.md`](../specs/mcp-operations.md)（Zotero・Scrapling・Workspace MCP の起動・認証・トラブルシュート）。
+- **運用 runbook（権威ある詳細）**: [`AGENTS.md`](./AGENTS.md)（シンボリックリンク構造 / 環境管理ポリシー / MCP 運用の原則）と [`../specs/mcp-operations.md`](../specs/mcp-operations.md)（Zotero・Scrapling・Workspace MCP の起動・認証・トラブルシュート）。
 - **Skills vs Commands vs Sub-agents の概念整理**: [`README.md`](./README.md)。
 - **リポジトリ全体（pixi / dotter / シェル）**: [`../README.md`](../README.md)。

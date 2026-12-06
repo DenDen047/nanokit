@@ -15,7 +15,7 @@ description: >
 >
 > **Note**: このスキルはプロジェクト単位の `pixi.toml` / `pyproject.toml` による
 > 環境構築を扱う。システムワイドなツール管理 (`pixi global` / `pixi-global.toml`)
-> については nanokit の CLAUDE.md を参照。
+> については nanokit の AGENTS.md を参照。
 
 ## 基本方針
 

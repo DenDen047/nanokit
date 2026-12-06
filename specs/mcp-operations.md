@@ -1,7 +1,7 @@
 # MCP 運用 runbook
 
 常駐 HTTP シングルトン MCP の起動・登録・認証・トラブルシュートの詳細。
-原則は `claude/CLAUDE.md` の「MCP 運用」節にあり、ここは構成表と故障時に開く手順書。
+原則は `claude/AGENTS.md` の「MCP 運用」節にあり、ここは構成表と故障時に開く手順書。
 
 いずれも Claude Code と Codex が 1 プロセスを共有する常駐 HTTP サーバ。bind は `127.0.0.1`
 のみ、認証なし (ローカル専用)。起動は `settings.json` の SessionStart hook +

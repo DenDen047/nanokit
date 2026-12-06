@@ -1,15 +1,20 @@
 #!/usr/bin/env swift
 // macOS の音声認識 (SpeechAnalyzer + SpeechTranscriber) で音声ファイルを文字に起こす。端末の中だけで動き、音声は外へ出ない。
 // macOS 26 以降専用。nanokit が ~/.pixi/bin/mac-transcribe へ symlink する。
-// 使い方: mac-transcribe <音声ファイル> [ロケール。既定 ja-JP] [--timestamps]
+// 使い方: mac-transcribe <音声ファイル> [ロケール。既定 ja-JP] [--timestamps | --words]
+//   --timestamps  区切りごとに [時:分:秒] を付けた文字
+//   --words       単語ごとの時刻を JSON {"words":[{"word","start","end"},...]} で出す (秒)
 import AVFoundation
 import Foundation
 import Speech
 
-let args = CommandLine.arguments.dropFirst().filter { $0 != "--timestamps" }
-let showTimes = CommandLine.arguments.contains("--timestamps")
-guard let path = args.first else {
-    FileHandle.standardError.write("使い方: mac-transcribe <音声ファイル> [ロケール。既定 ja-JP] [--timestamps]\n".data(using: .utf8)!)
+let flags = Set(CommandLine.arguments.dropFirst().filter { $0.hasPrefix("--") })
+let args = CommandLine.arguments.dropFirst().filter { !$0.hasPrefix("--") }
+let showTimes = flags.contains("--timestamps")
+let wordsMode = flags.contains("--words")
+let usage = "使い方: mac-transcribe <音声ファイル> [ロケール。既定 ja-JP] [--timestamps | --words]\n"
+guard let path = args.first, flags.isSubset(of: ["--timestamps", "--words"]) else {
+    FileHandle.standardError.write(usage.data(using: .utf8)!)
     exit(2)
 }
 let wanted = Locale(identifier: args.dropFirst().first ?? "ja-JP")
@@ -22,7 +27,8 @@ func fail(_ msg: String) -> Never {
 guard let locale = await SpeechTranscriber.supportedLocale(equivalentTo: wanted) else {
     fail("\(wanted.identifier) はこの Mac の音声認識が対応していない")
 }
-let transcriber = SpeechTranscriber(locale: locale, transcriptionOptions: [], reportingOptions: [], attributeOptions: showTimes ? [.audioTimeRange] : [])
+let transcriber = SpeechTranscriber(locale: locale, transcriptionOptions: [], reportingOptions: [],
+                                    attributeOptions: showTimes || wordsMode ? [.audioTimeRange] : [])
 do {
     // 言語のモデルが未導入なら入れる (初回だけ時間がかかる)
     if let req = try await AssetInventory.assetInstallationRequest(supporting: [transcriber]) {
@@ -30,9 +36,18 @@ do {
         try await req.downloadAndInstall()
     }
     let file = try AVAudioFile(forReading: URL(fileURLWithPath: path))
-    let collector = Task {
+    let collector = Task { () -> (lines: [String], words: [[String: Any]]) in
         var lines: [String] = []
+        var words: [[String: Any]] = []
         for try await r in transcriber.results where r.isFinal {
+            if wordsMode {
+                for run in r.text.runs {
+                    guard let tr = run.audioTimeRange else { continue }
+                    let w = String(r.text[run.range].characters).trimmingCharacters(in: .whitespacesAndNewlines)
+                    if !w.isEmpty { words.append(["word": w, "start": tr.start.seconds, "end": tr.end.seconds]) }
+                }
+                continue
+            }
             let text = String(r.text.characters).trimmingCharacters(in: .whitespacesAndNewlines)
             if text.isEmpty { continue }
             if showTimes {
@@ -42,7 +57,7 @@ do {
                 lines.append(text)
             }
         }
-        return lines
+        return (lines, words)
     }
     let analyzer = SpeechAnalyzer(modules: [transcriber])
     if let last = try await analyzer.analyzeSequence(from: file) {
@@ -50,7 +65,13 @@ do {
     } else {
         await analyzer.cancelAndFinishNow()
     }
-    print(try await collector.value.joined(separator: "\n"))
+    let result = try await collector.value
+    if wordsMode {
+        let data = try JSONSerialization.data(withJSONObject: ["words": result.words], options: [.sortedKeys])
+        print(String(data: data, encoding: .utf8)!)
+    } else {
+        print(result.lines.joined(separator: "\n"))
+    }
 } catch {
     fail("\(error)")
 }

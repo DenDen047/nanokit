@@ -968,6 +968,19 @@ opencode_link_binary() {
     print_success "Linked $bin_dst -> $bin_src"
 }
 
+# The live config holds personal models, hosts and paths, so it stays out of this public repo:
+# nanokit tracks only a template and seeds ~/.config/opencode/opencode.jsonc from it once.
+opencode_seed_config() {
+    local dst="$HOME/.config/opencode/opencode.jsonc"
+    if [ -e "$dst" ] || [ -L "$dst" ]; then
+        print_info "Keeping existing $dst"
+        return 0
+    fi
+    mkdir -p "$(dirname "$dst")"
+    cp "$NANOKIT_ROOT/opencode/opencode.example.jsonc" "$dst"
+    print_success "Created $dst from the template; fill in the provider and model"
+}
+
 opencode_install() {
     print_ascii_art
 
@@ -985,6 +998,9 @@ opencode_install() {
     echo ""
 
     opencode_link_binary
+    echo ""
+
+    opencode_seed_config
     echo ""
 
     if command -v opencode &> /dev/null; then

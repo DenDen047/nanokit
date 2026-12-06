@@ -87,8 +87,9 @@ Vivaldi は本人が名指しで頼んだときだけ使う。
 | 人物などの 3D 形状を写真から得る | Tripo | Tripo Studio MCP |
 | ちょっとした音声認識、音声の中身の要約や質問 | Antigravity の Gemini 4 Neon | `agy --model gemini-4-neon-low -p "<音声ファイルの絶対パス> を文字に起こして"`。音声を添付する引数は無く、指示文にパスを書けばエージェントが読む。Google AI Pro の枠の中で済む |
 | 精度が要る長い録音の書き起こし | Gemini API の `gemini-3.5-transcribe` | 話者の区別か単語の時刻を付けるときは、1 回 30 分以下に分けて送る |
-| 上の 2 つの枠を使い切ったときの音声認識 | macOS の音声認識 | `mac-transcribe <音声ファイル> [--timestamps]`。単語ごとの時刻が要るときは `--words` で JSON を出す。Mac の中だけで動き、費用もメモリもあまりかからない。話者の区別は無い。Whisper は使わない (macOS のほうが精度が良い) |
+| 上の 2 つの枠を使い切ったときの音声認識 | macOS の音声認識 | `mac-transcribe <音声ファイル> [--timestamps]`。単語ごとの時刻が要るときは `--words` で JSON を出す。Mac の中だけで動き、費用もメモリもあまりかからない。話者の区別は無い |
 
+- 音声認識に Whisper (openai-whisper、mlx-whisper、faster-whisper、whisper.cpp など) を使わない。新しく入れることも、既存のコードで呼ぶことも、うまくいかないときの逃げ道にすることもしない。Mac の中で済ませたいときや単語ごとの時刻が要るときは `mac-transcribe` を使う。
 - Codex の画像生成は Codex の週の枠を使う。まとめて大量に作るときは、先に本人に聞く。
 - Flow と Flow Music は、Google AI Pro を契約している仕事用アカウントで使う。CAPTCHA などのボット対策が出たら突破せずに止め、本人に渡す。
 - Tripo で実在の人物を扱うときは、本人の書面の許可を前提にする。納品物は Web の Studio で非公開にしてから作り、書き出したファイルの AI 生成の識別子は消さない。寸法の正確さが要る使い方では、正解のデータと照らして確かめる。

@@ -6,17 +6,6 @@
 
 共有 skill では利用中のクライアントに実在する tool を選ぶ。Claude Code plugin や account-level Connector にしかない tool を Codex や Antigravity 側で推測して呼ばず、代替 adapter が無ければ利用不能と明示する。組織固有の `workspace-hdt` / `workspace-personal` / `workspace-work` は Codex や Antigravity の user scope へ入れず、claude-settings の project adapter で認証境界を保つ。
 
-## コーディング基本則 (Karpathy 4 tenets)
-
-すべてのコード作成・修正・レビューで守る。詳細・例外は `~/.claude/skills/karpathy-guidelines/SKILL.md` を参照。
-
-1. **Think before coding** — 仮定を明示し、不明点は実装前に質問する
-2. **Simplicity first** — 投機的機能を入れない。最小コードで解く
-3. **Surgical changes** — 関係ない箇所のリファクタや整形を勝手にしない
-4. **Goal-driven** — 検証可能な成功条件を先に決める
-
-コード拡張子のファイルを編集する際は、各セッション初回に `PreToolUse` hook (`~/.claude/scripts/karpathy-reminder.sh`) がリマインダを注入する。
-
 ## 文章の書き方 (第三者が読むもの)
 
 レポート・コミットメッセージ・PR 説明・ドキュメント・Slack / Notion 投稿など第三者が読む文章では、**見た目の幅を抑えるためだけの改行を入れない**。1 段落 = 1 行で書き、改行は段落の区切り・箇条書きの項目・コードブロックなど構造上の意味がある位置にだけ使う。意味のない改行は貼り付け先で不自然に折り返され、diff も行単位で汚れる。折り返し表示はエディタや閲覧側の役目。

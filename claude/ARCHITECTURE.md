@@ -56,7 +56,6 @@ flowchart TB
     start -->|"5 つの MCP ランチャを起動 (冪等)"| mcp["常駐 MCP サーバ :8321 - :8325"]
     start --> work["ツール実行ループ<br/>(Edit / Bash / MCP ...)"]
 
-    work -->|"PreToolUse : Edit/Write"| kar["karpathy-reminder.sh<br/>コーディング 4 原則を注入"]
     work -->|"PostToolUse : 編集 / 画像 / ブラウザ"| vis["vision-reminder.sh<br/>スクショ目視を促す"]
     work --> endh["SessionEnd"]
 
@@ -149,7 +148,6 @@ flowchart TB
 | ライフサイクル | matcher | スクリプト / コマンド | 役割 | 会話への可視性 |
 |---|---|---|---|---|
 | `SessionStart` | `*` | `zotero` / `workspace-personal` / `workspace-hdt` / `workspace-work` / `scrapling` の各 `*-server.sh start` | 常駐 MCP を冪等起動 | 不可視（出力無視） |
-| `PreToolUse` | `Edit\|Write\|MultiEdit\|NotebookEdit` | `karpathy-reminder.sh` | コーディング 4 原則を初回注入 | system-reminder |
 | `PreToolUse` | `Bash` | `orca-tab-worktree-guard.py` | Orca のブラウザを `--worktree` なしで開く呼び出しを止め、この会話のワークスペースの指定を教える (省くと画面で選ばれている別のワークスペースに開く) | exit 2 で差し戻し |
 | `PostToolUse` | `Write\|Edit\|MultiEdit\|Bash` | `vision-reminder.sh` | 編集・プロット後にスクショ目視を促す | system-reminder（クールダウン付） |
 | `PostToolUse` | `mcp__claude-in-chrome__navigate\|mcp__playwright__browser_navigate` | `vision-reminder.sh` | ブラウザ遷移後にスクショ目視を促す (Orca の内蔵ブラウザは `Bash` の matcher 側で拾う) | 同上 |
@@ -186,7 +184,6 @@ claude/
 ├── ARCHITECTURE.md      # 本書（システム全体像）
 ├── settings.json        # hooks / env / permissions / model / plugins
 ├── scripts/             # フック実装 + MCP ランチャ
-│   ├── karpathy-reminder.sh        # PreToolUse: コーディング 4 原則
 │   ├── vision-reminder.sh          # PostToolUse: 視覚確認リマインダ
 │   ├── memory-extract.sh           # SessionEnd: 無音メモリ抽出
 │   ├── zotero-mcp-server.sh        # MCP ランチャ :8321
@@ -206,7 +203,6 @@ claude/
 | パーツ | 役割 | 連動 |
 |---|---|---|
 | `skills/visual-verify` | スクショ→チェックリスト採点 | 柱① / vision-reminder |
-| `skills/karpathy-guidelines` | コーディング 4 原則の詳細 | karpathy-reminder |
 | `skills/committing-changes` | コミット分割＋メッセージ規約 | git commit 前に必須 |
 | `agents/root-cause` | 原因切り分け専門 sub-agent | バグ・性能調査 |
 | `agents/status-briefing` | Notion/Slack/Gmail/Drive 横断の現状把握 | マルチアカウント収集 |

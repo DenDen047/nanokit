@@ -154,6 +154,8 @@ codex mcp get scrapling               # → transport: streamable_http
 USER_GOOGLE_EMAIL だけが異なる。`workspace` は Claude Code の予約名なので個人側は
 `workspace-personal`。
 
+**読み込むサービス**: 3 つのランチャはどれも `--tools gmail calendar drive docs sheets tasks` で起動し、使っていない Chat・Contacts・Forms・Slides・Apps Script・Search のツールを登録しない。登録したツールはすべてのセッションの文脈に名前が載るためで、過去の会話ログで使われたのがほぼこの 6 サービスだけだった。ほかのサービスが要るときは、3 つのランチャの `--tools` に足して `stop` → `start` する。
+
 **責務分担**: クライアント (HDT / uSonar / Lagoon / personal …) ごとの振り分け —
 direnv `.envrc`・per-client `.mcp.json`・Team アカウントの `CLAUDE_CONFIG_DIR` 隔離
 (`~/.claude-hdt`) — は別リポジトリ [`claude-settings`](https://github.com/DenDen047/claude-settings)

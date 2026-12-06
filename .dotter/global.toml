@@ -48,6 +48,8 @@ wezterm = { target = "$HOME/.config/wezterm", type = "symbolic", recurse = false
 "tools/coast/coast" = "$HOME/.pixi/bin/coast"
 # Gemini Notebook（旧 NotebookLM）の非公式 CLI。html-report-writing の report_audio.py がレポートの音声を作るのに使う。
 "tools/notebooklm/notebooklm" = "$HOME/.pixi/bin/notebooklm"
+# macOS の音声認識 (SpeechAnalyzer) で音声ファイルを書き起こす Swift スクリプト。macOS 26 以降専用。
+"claude/scripts/mac-transcribe" = "$HOME/.pixi/bin/mac-transcribe"
 "claude/agents" = { target = "$HOME/.claude/agents", type = "symbolic", recurse = false }
 "claude/output-styles" = { target = "$HOME/.claude/output-styles", type = "symbolic", recurse = false }
 "claude/ccstatusline/settings.json" = "$HOME/.config/ccstatusline/settings.json"

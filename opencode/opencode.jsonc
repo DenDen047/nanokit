@@ -2,8 +2,8 @@
   "$schema": "https://opencode.ai/config.json",
   // 無検閲のエージェントの送り先 (frogiraffe OKF decisions/uncensored-agent-opencode-abliteration.md)。
   // OpenCode 2 は起動時の -m が無いので、ここで標準のモデルを決める。
-  // 標準は PT80 の Qwen3.8-Flash-Next (-U 版、2026-11-26 決定)。PT80 が止まっているときは pt80llm up か /models で切り替える。
-  "model": "pt80-llm/qwen3.8-flash-next-u",
+  // 標準は PT80 の Qwen4-35B-A3B (-U 版、2026-12-06 に Qwen3.8-Flash-Next から置き換え)。PT80 が止まっているときは pt80llm up か /models で切り替える。
+  "model": "pt80-llm/qwen4-35b-a3b-u",
   // 会話を opencode.ai の公開ページにする /share を塞ぐ。
   "share": "disabled",
   // OpenCode 自身の配信 (Zen) を外す。無料のモデルは会話を学習に使うことがあり、
@@ -31,7 +31,7 @@
         }
       }
     },
-    // PT80 (A100 80GB) の Strata で動かす Qwen3.8-Flash-Next (OrcaRouter の -U 版、IQ3_XXS)。
+    // PT80 (A100 80GB) の llama-server で動かす Qwen4-35B-A3B (AtomicChat の -U 版、Q8_0)。
     // Mac の pt80llm up が起動とトンネル (127.0.0.1:18080) を受け持ち、鍵を ~/.config/pt80-llm/api-key に置く。
     "pt80-llm": {
       "name": "PT80 LLM",
@@ -41,12 +41,12 @@
         "apiKey": "{file:~/.config/pt80-llm/api-key}"
       },
       "models": {
-        "qwen3.8-flash-next-u": {
-          "modelID": "qwen3.8-flash-next-u-iq3_xxs",
-          "name": "Local PT80 Qwen3.8 Flash-Next (IQ3_XXS, -U)",
+        "qwen4-35b-a3b-u": {
+          "modelID": "qwen4-35b-a3b-u-q8_0",
+          "name": "Local PT80 Qwen4 35B-A3B (Q8_0, -U)",
           "capabilities": { "tools": true, "input": ["text"], "output": ["text"] },
           "compatibility": { "reasoningField": "reasoning_content" },
-          // サーバーの文脈はモデル本来の上限の 262,144。出力に 16K を残す。
+          // サーバーの文脈は 1 本あたり 262,144 (2 本同時、合計 524,288)。出力に 16K を残す。
           "limit": { "context": 262144, "output": 16384 }
         }
       }

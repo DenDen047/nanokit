@@ -12,7 +12,6 @@ npmrc = "$HOME/.npmrc"
 "pixi-global.toml" = "$HOME/.pixi/manifests/pixi-global.toml"
 "sheldon.toml" = "$HOME/.config/sheldon/plugins.toml"
 "tmux.conf" = "$HOME/.tmux.conf"
-wezterm = { target = "$HOME/.config/wezterm", type = "symbolic", recurse = false }
 "starship.toml" = "$HOME/.config/starship.toml"
 "uv.toml" = "$HOME/.config/uv/uv.toml"
 "yt-dlp/config" = "$HOME/.config/yt-dlp/config"

@@ -63,7 +63,7 @@ Antigravity reads its global customizations from `~/.gemini/config/`. Besides th
 
 ### 1Password CLI
 
-`./nanokit op-install` installs the 1Password CLI (`op`) into `~/.local/bin/op`. It is not on conda-forge and 1Password ships it only as a signed binary from its own CDN, so it lives outside pixi like `agy`. The command checks the binary's Apple code signature (team `2BUA8C4S2C`) before installing it, and re-running it updates to the latest release, because `op` does not update itself and `./nanokit upgrade` leaves it alone. Desktop app integration (Touch ID) is turned on by hand in the 1Password app under Settings > Developer.
+`./nanokit op-install` installs the 1Password CLI (`op`) into `~/.local/bin/op`. It is not on conda-forge and 1Password ships it only as a signed binary from its own CDN, so it lives outside pixi like `agy`. Before installing, the command checks the binary's signature: the Apple code signature (team `2BUA8C4S2C`) on macOS, and `op.sig` with GPG on Linux, where it installs with a warning if `gpg` is missing. Re-running it updates to the latest release, because `op` does not update itself and `./nanokit upgrade` leaves it alone. Desktop app integration (Touch ID) is turned on by hand in the 1Password app under Settings > Developer.
 
 ## Upstream updates (`./nanokit upgrade`)
 

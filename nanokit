@@ -79,6 +79,7 @@ show_help() {
     echo "  agent-config-sync ⚙️  Sync shared instructions, skills, and portable Codex/Antigravity settings (--diff to preview)"
     echo "  codex-config-sync ⚙️  Backward-compatible alias for agent-config-sync"
     echo "  antigravity-install 🪐 Install Google Antigravity CLI (agy) and sync shared agent config"
+    echo "  op-install         🔑 Install or update the 1Password CLI (op)"
     echo "  opencode-install   🧩 Install OpenCode via npm (optional)"
     echo "  opencode-update    🔄 Update OpenCode to the latest version"
     echo "  opencode-uninstall 🧹 Remove OpenCode"
@@ -825,6 +826,75 @@ antigravity_install() {
     print_success "🪐 Antigravity CLI setup completed!"
 }
 
+# 1Password ships its CLI (op) only as a signed binary from its own CDN; it is
+# not on conda-forge and does not self-update, so it lives in ~/.local/bin like
+# agy. Re-running installs the latest release when the local one is older.
+# The binary's signature is checked before it is installed: the Apple code
+# signature (team 2BUA8C4S2C) on macOS, the GPG signature op.sig on Linux.
+op_install() {
+    print_ascii_art
+    local bin_dir="$HOME/.local/bin"
+    local latest current="" os arch
+    latest="$(curl -fsSL https://app-updates.agilebits.com/check/1/0/CLI2/en/2.0.0/N \
+        | python3 -c 'import sys, json; print(json.load(sys.stdin)["version"])')" || {
+        print_error "Could not look up the latest 1Password CLI version"
+        exit 1
+    }
+    [[ -x "$bin_dir/op" ]] && current="$("$bin_dir/op" --version 2>/dev/null)"
+    if [[ "$current" == "$latest" ]]; then
+        print_info "op $current is already the latest"
+        return 0
+    fi
+
+    case "$(uname -s)" in
+        Darwin) os=darwin ;;
+        Linux) os=linux ;;
+        *) print_error "Unsupported OS: $(uname -s)"; exit 1 ;;
+    esac
+    case "$(uname -m)" in
+        arm64 | aarch64) arch=arm64 ;;
+        x86_64) arch=amd64 ;;
+        *) print_error "Unsupported architecture: $(uname -m)"; exit 1 ;;
+    esac
+
+    print_step "Installing 1Password CLI v$latest into $bin_dir..."
+    local tmp
+    tmp="$(mktemp -d)"
+    if ! curl -fsSL "https://cache.agilebits.com/dist/1P/op2/pkg/v$latest/op_${os}_${arch}_v$latest.zip" -o "$tmp/op.zip" \
+        || ! unzip -q "$tmp/op.zip" -d "$tmp"; then
+        rm -rf "$tmp"
+        print_error "1Password CLI download failed"
+        exit 1
+    fi
+
+    if [[ "$os" == darwin ]]; then
+        if ! codesign --verify --strict "$tmp/op" \
+            || ! codesign -dv "$tmp/op" 2>&1 | grep -qx 'TeamIdentifier=2BUA8C4S2C'; then
+            rm -rf "$tmp"
+            print_error "op is not signed by AgileBits (team 2BUA8C4S2C); not installing"
+            exit 1
+        fi
+    elif command -v gpg &> /dev/null; then
+        if ! gpg --keyserver keyserver.ubuntu.com --receive-keys 3FEF9748469ADBE15DA7CA80AC2D62742012EA22 \
+            || ! gpg --verify "$tmp/op.sig" "$tmp/op"; then
+            rm -rf "$tmp"
+            print_error "op failed GPG verification; not installing"
+            exit 1
+        fi
+    else
+        print_warning "gpg not found; installing op without checking op.sig"
+    fi
+
+    mkdir -p "$bin_dir"
+    command install -m 755 "$tmp/op" "$bin_dir/op"  # nanokit defines its own install()
+    rm -rf "$tmp"
+    print_success "1Password CLI installed: $("$bin_dir/op" --version)"
+    echo ""
+    print_info "Next steps (manual):"
+    print_info "  1Password app > Settings > Developer > Integrate with 1Password CLI (and Touch ID)"
+    print_info "  op vault list    # first run asks you to unlock"
+}
+
 # Sync the shared instruction/skill sources to both clients while upserting only
 # nanokit's portable keys into Codex's stateful config.toml. Pass --diff to preview.
 agent_config_sync() {
@@ -1392,6 +1462,9 @@ main() {
             ;;
         "antigravity-install")
             antigravity_install
+            ;;
+        "op-install")
+            op_install
             ;;
         "opencode-install")
             opencode_install

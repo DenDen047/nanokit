@@ -61,6 +61,10 @@ On a new host the Codex plugin is declared in `claude/settings.json` via `extraK
 
 Antigravity reads its global customizations from `~/.gemini/config/`. Besides the shared `AGENTS.md` and skills, the sync links `antigravity/rules/*.md` there (`personal-memory.md` inlines the personal memory index, since Antigravity has no `@import`), merges the named hooks in `antigravity/hooks.json` into the live `hooks.json` while keeping hook names it does not own, and registers the shared MCPs with `agy mcp add`. Antigravity truncates a rule file at 24,000 bytes after inlining.
 
+### 1Password CLI
+
+`./nanokit op-install` installs the 1Password CLI (`op`) into `~/.local/bin/op`. It is not on conda-forge and 1Password ships it only as a signed binary from its own CDN, so it lives outside pixi like `agy`. The command checks the binary's Apple code signature (team `2BUA8C4S2C`) before installing it, and re-running it updates to the latest release, because `op` does not update itself and `./nanokit upgrade` leaves it alone. Desktop app integration (Touch ID) is turned on by hand in the 1Password app under Settings > Developer.
+
 ## Upstream updates (`./nanokit upgrade`)
 
 `claude/scripts/nanokit-upgrade.sh` checks and updates everything nanokit pulls in from outside. It finds its targets in the repo itself, so there is no separate list to keep in sync:

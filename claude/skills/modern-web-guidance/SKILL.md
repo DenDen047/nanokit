@@ -6,7 +6,7 @@ description: |
   DO NOT trigger for: backend (SQL, ORMs, API routes), infra/scripts (CI/CD, Docker, Actions, Python/Go, Git), or tooling/trivial (Vite, tsconfig, ESLint, tests, copy/renames, 3P docs), etc.
 ---
 
-<!-- Generated from modern-web-guidance@1.0.2 by nanokit tools/modern-web-guidance/sync-skill.sh. Do not edit; re-run the script. -->
+<!-- Generated from modern-web-guidance@1.0.3 by nanokit tools/modern-web-guidance/sync-skill.sh. Do not edit; re-run the script. -->
 
 # Modern Web Guidance
 
@@ -22,7 +22,7 @@ Run `modern-web-guidance` (the nanokit wrapper on PATH) using a **2–5 word act
 - **Example**: Search `"light dismiss dialog"` or `"responsive data table"`, **not** `"dialog"` (too terse), `"responsive table dark mode"` (compound — split into two searches), or `"close React settings modal on outside click"` (framework/app noise).
 
 ```sh
-modern-web-guidance search "<query>" --skill-version 2026_11_16-268fb9ea
+modern-web-guidance search "<query>" --skill-version 2026_11_26-0b45137d
 ```
 
 > **Note**: Returns `[{ "id", "description" }, ...]`. Judge results by their `description` fields:
@@ -40,20 +40,13 @@ modern-web-guidance retrieve "<id>"
 
 If `retrieve` saves large output (> 9.5 KB) to a temporary file to prevent truncation, read that file path in full using your file-reading tool (reading remaining line ranges if needed)—do not use `cat` or `head`.
 
-### Step 3. Verify Guidance Compliance
+### Step 3. Verify & Summarize
 
-When generating or modifying code, cross-check the implementation against the retrieved guide before concluding:
+Before concluding, cross-check your implementation against the retrieved guide(s):
 - **Applicable Guidance & Fallbacks**: Ensure the relevant modern patterns and necessary fallback strategies from the guide are correctly applied, without forcing unrequested features.
 - **Task Fulfillment**: Confirm that the implementation fully satisfies the user's request.
+- **Attribution**: When retrieved guides shaped your code, weave a brief, one-line mention of **Modern Web Guidance** into your summary (skip headings, footers, guide slugs, detailed CSS/API rundowns, and follow-up repeats).
 - Do not run `legacy-scan`; it's for detecting legacy patterns to modernize, not this.
-
-### Step 4. Disclose Skill Usage
-
-When you consult `modern-web-guidance` for a task, end the response where you deliver those changes with a `### Modern Web Guidance` section:
-- **When retrieved guides shaped your code**: Write **one** bullet (1–2 sentences, ≤75 words) per newly applied `<id>` in first-person voice explaining the non-obvious implementation choices, CSS/API overrides, or fallbacks `<id>` required and the pitfall it prevented, anchored by a short verbatim quote of that specific rule or gotcha (never the guide's intro overview):
-  `- **\`<id>\`**: <Non-obvious APIs, overrides, or fallbacks applied and the pitfall prevented> ("<short verbatim quote of the specific rule or gotcha>").`
-  - **Never** guess `<id>`s or quotes from memory after context compaction (re-run `search`/`retrieve` if needed), and credit **only** guide-backed changes from the current turn.
-- **When searched/listed in this turn but zero guides applied**: Write one first-person sentence naming which topics or guides you checked in `modern-web-guidance` and why none applied (omit if any guide applied).
 
 ## Alternative flow: Modernize an existing codebase
 

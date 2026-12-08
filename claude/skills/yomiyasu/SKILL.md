@@ -4,10 +4,11 @@ description: AIが生成した日本語を推敲するスキル。利用者が y
 license: MIT
 metadata:
     github-path: skills/yomiyasu
-    github-ref: refs/tags/v3.4.1
+    github-ref: refs/tags/v3.5.0
     github-repo: https://github.com/nanaism/yomiyasu
-    github-tree-sha: 1ad18b0ff92f298e17e54d4890f69a6c04b0f347
-    version: 3.4.1
+    github-repo-id: "1397771878"
+    github-tree-sha: 268ac29f9c2fc8761d9909e9ec035e2616b2ddca
+    version: 3.5.0
 name: yomiyasu
 ---
 # yomiyasu

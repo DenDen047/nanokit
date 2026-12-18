@@ -207,7 +207,7 @@ exposed = { gdown = "gdown" }
 [envs.nvtop]
 channels = ["conda-forge"]
 dependencies = { nvtop = "*" }
-exposed = { nvtop = "nvtop" }
+exposed = { nvtop = "nvtop", nvtop-aggregate = "nvtop-aggregate" }
 
 [envs.python]
 channels = ["conda-forge"]

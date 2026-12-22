@@ -49,6 +49,7 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/noarch/tzdata-2026e-h5d301ff_0.conda
       - pypi: https://files.pythonhosted.org/packages/04/2c/9e69d73c4297508be9e3b64a970ea3971b3eb8db64ffc5802d40bd25981f/jsonschema_path-0.5.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/04/4b/29cac41a4d98d144bf5f6d33995617b185d14b22401f75ca86f384e87ff1/h11-0.16.0-py3-none-any.whl
+      - pypi: https://files.pythonhosted.org/packages/04/ab/fceba584a2f90d2a598200c932c94f1c2ce6f01290a0b0a4971097e46004/pyyaml-6.0.5-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
       - pypi: https://files.pythonhosted.org/packages/05/6d/78dc67a9e779e594b49bf62604034d3a6aa428a55afc729cafda4b7333e1/googleapis_common_protos-1.76.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/07/b3/ddfec4c96dec0665e71b5d3df9137959e934888d392fa491532b90e8ba12/transformers-5.27.1-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/0a/66/9a06c2227fedfd4919f0eaaa8b94377d9730882a7e4f95823c9a331ab5e1/tzdata-2026.6-py2.py3-none-any.whl
@@ -64,19 +65,23 @@ environments:
       - pypi: https://files.pythonhosted.org/packages/1d/6d/b26eb1e75395925b3a142ed351cbed2ec8212f5c9d937aee3df32c701baa/rpds_py-2026.9.1-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
       - pypi: https://files.pythonhosted.org/packages/1e/0c/5346358b3a20275d256978c35203ddc2c8617f78c1b23795b79ba22ced6d/dnspython-2.9.2-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/1e/39/c58835ec8392a91b8d7bad83760eafc3085f64788b722ec2b44a27b3ca3e/nvidia_cuda_nvrtc-13.2.86-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl
+      - pypi: https://files.pythonhosted.org/packages/1e/fc/5edac2d21a132f036a1147082bd341e9b7ed855f17d1079dc012123f5f14/openai-3.69.1-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/20/d7/4a2878f128df729db3ca04e71bfce26405cc2e0c9ebe19c592feeb4c61b9/mcp-2.3.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/23/c5/661a73a9042fc5f81cdd5fe6e89f4170b3b33f7962e709987e2b5e5f1381/nvidia_cufile-1.17.1.22-py3-none-manylinux_2_27_x86_64.whl
       - pypi: https://files.pythonhosted.org/packages/26/ca/9c420be0671e228fd999fbe79a88194088cddb1a1258fe62518d8c952c49/pymupdf_layout-2.2-py3-none-any.whl
+      - pypi: https://files.pythonhosted.org/packages/27/2d/cbdad25dc8ade52160e1fae87031eec54e819efe1e8d2ea59e7c48428c22/filelock-4.6.1-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/28/50/f203ff3a3ddfe19308efc83c5a3a29ed02bf786732ec35e68bf9162f3365/safetensors-0.8.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
+      - pypi: https://files.pythonhosted.org/packages/2a/6c/4df62db7d535c9b55abf7dfc92f86f15234eb82f7f45ce9ffc2be9f70743/urllib3-2.8.1-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/2c/58/ca301544e1fa93ed4f80d724bf5b194f6e4b945841c5bfd555878eea9fcb/referencing-0.37.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/2c/ab/fc8290c6a4c722e5514d80f62b2dc4c4df1a68a41d1364e625c35990fcf3/overrides-7.7.0-py3-none-any.whl
-      - pypi: https://files.pythonhosted.org/packages/2f/35/d72bd04a1be8d06047cb25274cd7e3f368b7a0cb8757d47bedc01042fcff/filelock-4.6.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/2f/60/10ed756c1f341eef87fb886cca206cf7e24ff800294aff79833ac87bebc9/bcrypt-5.1.0-cp39-abi3-manylinux_2_28_x86_64.whl
       - pypi: https://files.pythonhosted.org/packages/2f/a9/52b89563d154433d79b51ed1eb4842bf7334cb2696891a7fe135618853d7/python_dateutil-4.0.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/30/a7/caf58945e4b58d65a2e1600a58874c054186ed409c4ea39de423a0862dcb/idna-3.22-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/31/57/9d3eb823a03c33e9d4c810e6a3276e3a6dc820a7fdc0961db2c04e613817/openapi_pydantic-0.6.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/31/7d/164b7ffc8624fe9efb4221bf9af485d5c1e41b9ae118045d2b6dc5457d8b/click-8.5.1-py3-none-any.whl
+      - pypi: https://files.pythonhosted.org/packages/33/56/f6f2a1996080f89ccd4390efc4ef9e51b4ddb3aa9b537684c42fb2f8bbb0/multidict-7.3.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
       - pypi: https://files.pythonhosted.org/packages/34/7d/2661f2fb3ac4302f3a246f5fc030213ac60c1fe0bce84f9783dbd831dbb7/nvidia_cusparselt_cu13-0.8.1-py3-none-manylinux2014_x86_64.whl
+      - pypi: https://files.pythonhosted.org/packages/37/83/ee013fa8db80c6980d0775b3a27f82c29b3fa552da1b1f0a85fc9babaf56/cuda_pathfinder-1.10.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/3a/40/6706b82693715581457c6d5423eaa7faae576bb0526c5738a57085eb4449/tokenizers-0.23.3-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
       - pypi: https://files.pythonhosted.org/packages/3a/99/f09b0debe5548a1c72bda118309d664b281d463670d7afc54094e21784ab/httpcore2-2.18.1-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/3b/5d/63d4ae3b9daea098d5d6f5da83984853c1bbacd5dc826764b249fe119d24/requests_oauthlib-2.0.0-py2.py3-none-any.whl
@@ -87,11 +92,8 @@ environments:
       - pypi: https://files.pythonhosted.org/packages/41/28/868ed0c6ade5e6a75b25166b3cf191f4a2ff58ad618c1e40befb776c97c5/nvidia_cufft-12.2.0.57-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
       - pypi: https://files.pythonhosted.org/packages/41/45/1a4ed80516f02155c51f51e8cedb3c1902296743db0bbc66608a0db2814f/jsonschema_specifications-2025.9.1-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/42/43/612036bf387d34afff1ec77d3aabe0d16776f1727b00b8bc4540fe5472b1/torch-2.15.0-cp312-cp312-manylinux_2_28_x86_64.whl
-      - pypi: https://files.pythonhosted.org/packages/43/50/6bd8600b4843f0a9d939e0cc0f4160f4c727bd6c69e4f7e294a1caa93db8/multidict-7.2.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
       - pypi: https://files.pythonhosted.org/packages/43/e3/7d92a15f894aa0c9c4b49b8ee9ac9850d6e63b03c9c32c0367a13ae62209/mpmath-1.3.0-py3-none-any.whl
-      - pypi: https://files.pythonhosted.org/packages/45/9a/449458319e8dd1277178a39faae3d853395b372f74fdc39b858068cf3649/sse_starlette-3.8.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/47/8d/d529b5d697919ba8c11ad626e835d4039be708a35b0d22de83a269a6682c/pyasn1_modules-0.4.2-py3-none-any.whl
-      - pypi: https://files.pythonhosted.org/packages/48/e5/7b9456f3cf7e2e20dc6c3e47aafb085ed3c5c50215f0c3e32955aac5dc45/google_auth-2.63.6-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/49/d3/b8441a820a491ddfc024b0b0cf0393375b75ea13866d9c66727e54c2fc80/typing_extensions-4.16.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/49/ee/16bde09927e7ffacd50b117cd7d1dc764d145f03249fc41fdf6dfba3301f/nvidia_nvtx-13.2.86-py3-none-manylinux1_x86_64.manylinux_2_5_x86_64.whl
       - pypi: https://files.pythonhosted.org/packages/4a/dd/7d48672ff4fabc8fe51e05575cf47b75cbef640c6fed37f1f9cdd1028ab6/cyclopts-5.7.6-py3-none-any.whl
@@ -110,7 +112,6 @@ environments:
       - pypi: https://files.pythonhosted.org/packages/5e/7e/7ffaae13415e8f51c8e8d5d1845f2de7a27ebf2717e97a38d7e7446d6030/joserfc-1.8.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/5e/b1/9530d6bee606979d54501adcc767d958a38929827f11a524b0d93429d2ad/annotated_doc-0.0.7-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/60/d1/38f3a3405989a89ac18390803e70c6ad7c7760da4f9b83cbeca0c44a0c72/python_dotenv-1.2.4-py3-none-any.whl
-      - pypi: https://files.pythonhosted.org/packages/62/8e/e6101ff068e7e78b362879ffc0c7cbfe68c9742943c9b034f009fe19f88f/cuda_pathfinder-1.9.1-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/62/a1/3d680cbfd5f4b8f15abc1d571870c5fc3e594bb582bc3b64ea099db13e56/jinja2-3.1.6-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/64/b4/17d4b0b2a2dc85a6df63d1157e028ed19f90d4cd97c36717afef2bc2f395/attrs-26.1.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/66/00/d9411780634917e0303e458841c60ce667e68c843575c0b258027b699f22/opentelemetry_exporter_otlp_proto_common-1.46.1-py3-none-any.whl
@@ -125,14 +126,14 @@ environments:
       - pypi: https://files.pythonhosted.org/packages/70/c6/8f8c5e893d183082ea78f973aebc7ebc845ee219d68bddac73b0f62490fe/nvidia_cuda_runtime-13.2.86-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
       - pypi: https://files.pythonhosted.org/packages/71/43/1947f06babed6b3f1d7f38b0c767f52df66bfb2bc10b468c4a7de9eceff2/aiohappyeyeballs-2.7.1-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/71/46/17f022dd3e953bf20a04a028a21ec746d942f8d2af30fa0f124fa0e6a684/pygments-2.21.0-py3-none-any.whl
-      - pypi: https://files.pythonhosted.org/packages/71/cb/05eb75de120609847368545e6dc8082ed6811b417f31e786e84516203692/openai-3.69.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/73/a6/9095927cadc099ad7d101027e3a0a02e919d5c6a51ded17a8df5f857c828/uvloop-0.24.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
       - pypi: https://files.pythonhosted.org/packages/75/35/d010c604b27537edf92d6e3cb1cbbf3eede470c735c3b18e58d09567ac42/pymupdf4llm-2.2-py3-none-any.whl
-      - pypi: https://files.pythonhosted.org/packages/7b/dc/115a27691b95f23fc5eafbc26cbd805570f14c50476480daa8d1d863cb98/fastmcp-4.2.9-py3-none-any.whl
+      - pypi: https://files.pythonhosted.org/packages/77/b5/95a84488e6190a1f99f46d3c22e221014aa99206b00ff92017dd5116a134/fastmcp-4.2.10-py3-none-any.whl
+      - pypi: https://files.pythonhosted.org/packages/7a/f0/f735cbd6be62225e1ad0672eb96840dee2513dbe3ade2b69d69050abf0de/google_auth-2.63.7-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/7e/cd/fe58041e9011f307c490e3e17dd48cc516448f7c698a3f2d9d9d65d7e6a8/networkx-3.7-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/7e/f5/f66802a942d491edb555dd61e3a9961140fd64c90bce1eafd741609d334d/httpcore-1.0.9-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/7f/61/f04912e63702e73fb2a378f9c0a1ad9eb17a334a11a6b3fe1daa593903c2/feedparser-6.0.14-py3-none-any.whl
-      - pypi: https://files.pythonhosted.org/packages/7f/ac/e5e79387d41e5c5ff38219f49774f2e66df446edc7bbecdca31f4e9648ab/fastmcp_slim-4.2.9-py3-none-any.whl
+      - pypi: https://files.pythonhosted.org/packages/7f/ce/807b8c140698bef8dcd0d878ac05772db37971ba7c31f735aaba62632987/platformdirs-4.15.1-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/80/8f/a699c0a3342b6768ea37952b741634fc60bf541ded9da81ab92daba1f41a/cryptography-51.0.1-cp311-abi3-manylinux_2_28_x86_64.whl
       - pypi: https://files.pythonhosted.org/packages/81/33/efddeeec49af6ddae162e2824c77f8b1136c2ad43ec8d8fec53fb70c93ef/sentence_transformers-6.3.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/82/3b/64d4899d73f91ba49a8c18a8ff3f0ea8f1c1d75481760df8c68ef5235bf5/rich-15.0.0-py3-none-any.whl
@@ -153,8 +154,6 @@ environments:
       - pypi: https://files.pythonhosted.org/packages/8c/41/22f74631763c50a6ec76fec1e6a9557ffba181fe5048135520284a5746f3/jiter-0.19.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
       - pypi: https://files.pythonhosted.org/packages/8f/b7/559f59d57d18b44c6d1250d2eeaa676e028b9c527431f5d0736478a73ba1/Unidecode-1.4.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/91/be/55a5ac9c9307bbeeb66cd864e33fad90799198677a063c677cdeece98413/kernels-0.19.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
-      - pypi: https://files.pythonhosted.org/packages/92/9d/c4e665119135114480843e7ab388fa94d8480650450e6f8e26b70d323a4c/urllib3-2.8.0-py3-none-any.whl
-      - pypi: https://files.pythonhosted.org/packages/94/80/1d27f7084b983b7cfd1fb35e65a38276d9eddfdcdabc0922bb26cf9521bc/pyyaml-6.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
       - pypi: https://files.pythonhosted.org/packages/98/dc/3437018bd8ff7b64cbf17ca58f5fed7c1a5514e53ad728eb3888b34e9938/kubernetes-37.0.3-py2.py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/99/55/db07de81b5c630da5cbf5c7df646580ca26dfaefa593667fc6f2fe016d2e/tabulate-0.10.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/99/61/522b973ba38987b22a4a71beaed2ea6ac9fd4f687baaa2bc9a45100625e0/numpy-2.5.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
@@ -176,6 +175,7 @@ environments:
       - pypi: https://files.pythonhosted.org/packages/ac/1b/ea72dd62f26ce3e0a7870b85148b75a5987507629b712deebeb87f7cce9a/nvidia_cudnn_cu13-9.26.0.51-py3-none-manylinux_2_27_x86_64.whl
       - pypi: https://files.pythonhosted.org/packages/ad/9b/9fb3585dabcd73a1b2a6267f63f62649347c9e6d072c9fde365b105abb2c/build-1.6.1-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/af/80/5f726c1e442b072e2ab26be796e6d7c94b576170580d22fe0c541e09ce29/scikit_learn-1.10.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+      - pypi: https://files.pythonhosted.org/packages/b0/cb/87908a531cbc239fa86806e3c8ea3ddf3bff1f6b67c3a104e797c2db2f4c/sse_starlette-4.0.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/b1/db/dceb9dd5b231e1da801793f8acc9f3c52a7e1afe40bb1aae37e02b0faad5/cffi-2.1.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
       - pypi: https://files.pythonhosted.org/packages/b3/38/89ba8ad64ae25be8de66a6d463314cf1eb366222074cfda9ee839c56a4b4/mdurl-0.1.2-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/b4/76/a10d9fb5d9a0e46d5f95e5520bd1b2d8ad22a9c0a09d2f8c20c5ee842a96/nvidia_cuda_cupti-13.2.86-py3-none-manylinux_2_25_x86_64.whl
@@ -219,9 +219,9 @@ environments:
       - pypi: https://files.pythonhosted.org/packages/ea/73/b5d7be849e1ab0abe43a3f6cf6bcc962b9089173bda24de7a2ee1c5a31f4/aiofile-3.14.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/ea/8c/bb07c368abbf4021c4cd01c12edb526e00090f7f750ff1b88da6e6b6c7a6/orjson-3.13.0-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
       - pypi: https://files.pythonhosted.org/packages/ec/bc/be583006efe6a5bd50d64d3bbbea90d2bd42a5541868eda4d13359e17d18/httpx2-2.18.1-py3-none-any.whl
+      - pypi: https://files.pythonhosted.org/packages/ef/1b/79540a36ae7a96785e2dab0967fc3462abb9f58cf268b37c56fd16b8c57d/fastmcp_slim-4.2.10-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/ef/4f/86acc28b3406928e44ca805f71bbf1da8ae7ed05f0aa46fad2979c6924fb/pyzotero-1.18.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/ef/55/6dc6d6bb953bdfc52519a0059592c52b6e3b8ad51cf8256dffceb55b0610/setuptools-84.2.1-py3-none-any.whl
-      - pypi: https://files.pythonhosted.org/packages/f0/ac/48ca9fabb8b2c527c317c8cf5676b9e4fafac53b46608d88f7a09639003c/platformdirs-4.15.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/f1/f0/20152aa78eaed1f3546b5ab5694084370244c562f930f74c4ad8a31170dd/opentelemetry_api-1.46.1-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/f5/0e/090c52b122d8ec5fa37942c1410fea9cf04ce98bca0c84dde7f0aa11594d/python_multipart-0.0.34-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/fa/72/83e7c71bfdb1912922b35d53f06171bd31ddb8e812d63b173f3df9083cf4/opentelemetry_exporter_otlp_common-0.67b1-py3-none-any.whl
@@ -278,18 +278,22 @@ environments:
       - pypi: https://files.pythonhosted.org/packages/1c/cb/2f6aa982e2860c1156830db3da7f823b71784ed7d533ca289ea9b6c6347a/beartype-0.23.1-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/1e/0c/5346358b3a20275d256978c35203ddc2c8617f78c1b23795b79ba22ced6d/dnspython-2.9.2-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/1e/b3/058dbfb1857b484c9cf9cc135659f50b85ce66e03c99e44dc2f7b6161f55/yarl-1.25.1-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl
+      - pypi: https://files.pythonhosted.org/packages/1e/fc/5edac2d21a132f036a1147082bd341e9b7ed855f17d1079dc012123f5f14/openai-3.69.1-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/20/d7/4a2878f128df729db3ca04e71bfce26405cc2e0c9ebe19c592feeb4c61b9/mcp-2.3.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/22/ff/c6615806c14aab34f82b9424ccde8ce6e417315fd57ce1c5b4d4747888e1/aiohttp-3.14.5-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl
       - pypi: https://files.pythonhosted.org/packages/24/d1/4dc4bec3f50925b70f65b7bc98b2a54688dfc9b80802a44a3823d81813e9/mmh3-5.3.2-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl
       - pypi: https://files.pythonhosted.org/packages/26/ca/9c420be0671e228fd999fbe79a88194088cddb1a1258fe62518d8c952c49/pymupdf_layout-2.2-py3-none-any.whl
+      - pypi: https://files.pythonhosted.org/packages/27/2d/cbdad25dc8ade52160e1fae87031eec54e819efe1e8d2ea59e7c48428c22/filelock-4.6.1-py3-none-any.whl
+      - pypi: https://files.pythonhosted.org/packages/2a/6c/4df62db7d535c9b55abf7dfc92f86f15234eb82f7f45ce9ffc2be9f70743/urllib3-2.8.1-py3-none-any.whl
+      - pypi: https://files.pythonhosted.org/packages/2c/42/a54c7a08cddd9822756106e1f686cf1f9563dde4c647fa7efa9ab588cbb4/multidict-7.3.0-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl
       - pypi: https://files.pythonhosted.org/packages/2c/58/ca301544e1fa93ed4f80d724bf5b194f6e4b945841c5bfd555878eea9fcb/referencing-0.37.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/2c/ab/fc8290c6a4c722e5514d80f62b2dc4c4df1a68a41d1364e625c35990fcf3/overrides-7.7.0-py3-none-any.whl
-      - pypi: https://files.pythonhosted.org/packages/2f/35/d72bd04a1be8d06047cb25274cd7e3f368b7a0cb8757d47bedc01042fcff/filelock-4.6.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/2f/a9/52b89563d154433d79b51ed1eb4842bf7334cb2696891a7fe135618853d7/python_dateutil-4.0.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/30/a7/caf58945e4b58d65a2e1600a58874c054186ed409c4ea39de423a0862dcb/idna-3.22-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/31/57/9d3eb823a03c33e9d4c810e6a3276e3a6dc820a7fdc0961db2c04e613817/openapi_pydantic-0.6.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/31/5f/e52f9ec2a834bf8ce6e33e186bed4fcfce784a62d2cdca8d6e7c297d71c9/cryptography-51.0.1-cp311-abi3-manylinux_2_28_aarch64.whl
       - pypi: https://files.pythonhosted.org/packages/31/7d/164b7ffc8624fe9efb4221bf9af485d5c1e41b9ae118045d2b6dc5457d8b/click-8.5.1-py3-none-any.whl
+      - pypi: https://files.pythonhosted.org/packages/37/83/ee013fa8db80c6980d0775b3a27f82c29b3fa552da1b1f0a85fc9babaf56/cuda_pathfinder-1.10.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/38/4e/937bc4d2e6f8ab9664ec79931fbbd69efff47e513ec2924b071e4b0ff774/chromadb-1.5.9-cp39-abi3-manylinux_2_17_aarch64.manylinux2014_aarch64.whl
       - pypi: https://files.pythonhosted.org/packages/3a/99/f09b0debe5548a1c72bda118309d664b281d463670d7afc54094e21784ab/httpcore2-2.18.1-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/3b/5d/63d4ae3b9daea098d5d6f5da83984853c1bbacd5dc826764b249fe119d24/requests_oauthlib-2.0.0-py2.py3-none-any.whl
@@ -299,12 +303,10 @@ environments:
       - pypi: https://files.pythonhosted.org/packages/42/ff/bf7d54f362748fd6a49277b9d6531c394074110fedf50ad791ec59133fbb/rpds_py-2026.9.1-cp312-cp312-manylinux_2_17_aarch64.manylinux2014_aarch64.whl
       - pypi: https://files.pythonhosted.org/packages/43/e3/7d92a15f894aa0c9c4b49b8ee9ac9850d6e63b03c9c32c0367a13ae62209/mpmath-1.3.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/44/de/f98430906df1545ffde0d543dd124a7a439bc2cd32b36b9c53f805df7333/cffi-2.1.1-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.whl
-      - pypi: https://files.pythonhosted.org/packages/45/9a/449458319e8dd1277178a39faae3d853395b372f74fdc39b858068cf3649/sse_starlette-3.8.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/46/07/5d1a151bc11600434fe799e73abfc6a4d463d02e149a20e47c59d3a985ae/orjson-3.13.0-cp312-cp312-manylinux_2_17_aarch64.manylinux2014_aarch64.whl
       - pypi: https://files.pythonhosted.org/packages/46/4f/bc2ac8e6c624bade0e76dd1ad1a9af9926f212b556468f4345db94acc375/scikit_learn-1.10.0-cp312-cp312-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl
       - pypi: https://files.pythonhosted.org/packages/46/e1/cdc1797eadf82d3a9a575a19b33fdc871a97edbec42c00b5b5e914f4aff4/nvidia_cusparselt_cu13-0.8.1-py3-none-manylinux2014_aarch64.whl
       - pypi: https://files.pythonhosted.org/packages/47/8d/d529b5d697919ba8c11ad626e835d4039be708a35b0d22de83a269a6682c/pyasn1_modules-0.4.2-py3-none-any.whl
-      - pypi: https://files.pythonhosted.org/packages/48/e5/7b9456f3cf7e2e20dc6c3e47aafb085ed3c5c50215f0c3e32955aac5dc45/google_auth-2.63.6-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/49/d3/b8441a820a491ddfc024b0b0cf0393375b75ea13866d9c66727e54c2fc80/typing_extensions-4.16.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/4a/8f/1e43fb994513c7c7a9c6965272ef89d963c1bd4080993a6267bf913701d1/onnxruntime-1.32.0-cp312-cp312-manylinux_2_28_aarch64.whl
       - pypi: https://files.pythonhosted.org/packages/4a/dd/7d48672ff4fabc8fe51e05575cf47b75cbef640c6fed37f1f9cdd1028ab6/cyclopts-5.7.6-py3-none-any.whl
@@ -325,7 +327,6 @@ environments:
       - pypi: https://files.pythonhosted.org/packages/60/d1/38f3a3405989a89ac18390803e70c6ad7c7760da4f9b83cbeca0c44a0c72/python_dotenv-1.2.4-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/60/df/9e6b603f1d64040ce3e076e9bce1b78e2d588d0aabc9783f351cecd861ab/nvidia_cusolver-12.2.0.11-py3-none-manylinux_2_27_aarch64.whl
       - pypi: https://files.pythonhosted.org/packages/61/a3/9cce18bafd5ddc6a7b712f885cf97c658f0f1b5248d11ea5aae53b37480b/uvloop-0.24.0-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl
-      - pypi: https://files.pythonhosted.org/packages/62/8e/e6101ff068e7e78b362879ffc0c7cbfe68c9742943c9b034f009fe19f88f/cuda_pathfinder-1.9.1-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/62/a1/3d680cbfd5f4b8f15abc1d571870c5fc3e594bb582bc3b64ea099db13e56/jinja2-3.1.6-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/63/65/37648c0c158dc222aba51c089eb3bdfa238e621674dc42d48706e639204f/psutil-7.2.2-cp36-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl
       - pypi: https://files.pythonhosted.org/packages/64/b4/17d4b0b2a2dc85a6df63d1157e028ed19f90d4cd97c36717afef2bc2f395/attrs-26.1.0-py3-none-any.whl
@@ -334,19 +335,19 @@ environments:
       - pypi: https://files.pythonhosted.org/packages/69/90/f63fb5873511e014207a475e2bb4e8b2e570d655b00ac19a9a0ca0a385ee/jsonschema-4.26.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/6c/c0/a98505f18594f1bce828bb159cec0fcf9860562f1a2c85913409fc8f3d9e/fsspec-2026.9.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/6d/39/5eec3296860b94ac20bb8ed807725b88f6adfab3f343df592afd975f5f86/certifi-2026.11.20-py3-none-any.whl
+      - pypi: https://files.pythonhosted.org/packages/6d/43/ac844358abf2146e2a1d89981af725d447dcce9a4dcd28e817a9f0c0c403/pyyaml-6.0.5-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl
       - pypi: https://files.pythonhosted.org/packages/6e/5f/01c1224ed1b5837b97b2ac3090bad33f192e66d2ccfb6c9b07dc31663a96/opentelemetry_proto-1.46.1-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/70/d7/f882fc667c963df61121708106a990c3d8b4d1d429b0020037b8f7539566/hf_xet-1.8.2-cp38-abi3-manylinux_2_28_aarch64.whl
       - pypi: https://files.pythonhosted.org/packages/71/43/1947f06babed6b3f1d7f38b0c767f52df66bfb2bc10b468c4a7de9eceff2/aiohappyeyeballs-2.7.1-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/71/46/17f022dd3e953bf20a04a028a21ec746d942f8d2af30fa0f124fa0e6a684/pygments-2.21.0-py3-none-any.whl
-      - pypi: https://files.pythonhosted.org/packages/71/cb/05eb75de120609847368545e6dc8082ed6811b417f31e786e84516203692/openai-3.69.0-py3-none-any.whl
-      - pypi: https://files.pythonhosted.org/packages/72/13/c081a1af93258029471636ea1c741141ece10f1045578a5f73ba99b694a0/multidict-7.2.1-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl
       - pypi: https://files.pythonhosted.org/packages/75/35/d010c604b27537edf92d6e3cb1cbbf3eede470c735c3b18e58d09567ac42/pymupdf4llm-2.2-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/75/9a/2e71719f31eaefe0e3a1706c4a1ded94e664bfd95ffca2b219a671faee01/scipy-1.18.1-cp312-cp312-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl
-      - pypi: https://files.pythonhosted.org/packages/7b/dc/115a27691b95f23fc5eafbc26cbd805570f14c50476480daa8d1d863cb98/fastmcp-4.2.9-py3-none-any.whl
+      - pypi: https://files.pythonhosted.org/packages/77/b5/95a84488e6190a1f99f46d3c22e221014aa99206b00ff92017dd5116a134/fastmcp-4.2.10-py3-none-any.whl
+      - pypi: https://files.pythonhosted.org/packages/7a/f0/f735cbd6be62225e1ad0672eb96840dee2513dbe3ade2b69d69050abf0de/google_auth-2.63.7-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/7e/cd/fe58041e9011f307c490e3e17dd48cc516448f7c698a3f2d9d9d65d7e6a8/networkx-3.7-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/7e/f5/f66802a942d491edb555dd61e3a9961140fd64c90bce1eafd741609d334d/httpcore-1.0.9-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/7f/61/f04912e63702e73fb2a378f9c0a1ad9eb17a334a11a6b3fe1daa593903c2/feedparser-6.0.14-py3-none-any.whl
-      - pypi: https://files.pythonhosted.org/packages/7f/ac/e5e79387d41e5c5ff38219f49774f2e66df446edc7bbecdca31f4e9648ab/fastmcp_slim-4.2.9-py3-none-any.whl
+      - pypi: https://files.pythonhosted.org/packages/7f/ce/807b8c140698bef8dcd0d878ac05772db37971ba7c31f735aaba62632987/platformdirs-4.15.1-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/81/11/1767ef120299972822a43aceffbc81ac813aad2089d817e36e4e12aa4c9c/nvidia_nvshmem_cu13-3.7.2-py3-none-manylinux2014_aarch64.manylinux_2_17_aarch64.whl
       - pypi: https://files.pythonhosted.org/packages/81/33/efddeeec49af6ddae162e2824c77f8b1136c2ad43ec8d8fec53fb70c93ef/sentence_transformers-6.3.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/81/dc/9a056ef9bd05c55ddaed3afce160702e4ce8303b9ec1b38066044c18dcd2/nvidia_cuda_cccl-13.3.5.0.6-py3-none-manylinux2014_aarch64.manylinux_2_17_aarch64.whl
@@ -365,7 +366,6 @@ environments:
       - pypi: https://files.pythonhosted.org/packages/8a/db/55a262f3606bebcae07cc14095338471ad7c0bbcaa37707e6f0ee49725b7/importlib_resources-7.1.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/8f/83/f61505a05109ef3293dfb1ff594d13d64a2324ac3482be2cedc2be818256/frozenlist-1.8.0-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl
       - pypi: https://files.pythonhosted.org/packages/8f/b7/559f59d57d18b44c6d1250d2eeaa676e028b9c527431f5d0736478a73ba1/Unidecode-1.4.0-py3-none-any.whl
-      - pypi: https://files.pythonhosted.org/packages/92/9d/c4e665119135114480843e7ab388fa94d8480650450e6f8e26b70d323a4c/urllib3-2.8.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/95/4c/3ecc59c99c28652d8d08d9b5be65770a14d2cadc616dad94224cee2b0e7e/httptools-0.9.0-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl
       - pypi: https://files.pythonhosted.org/packages/98/dc/3437018bd8ff7b64cbf17ca58f5fed7c1a5514e53ad728eb3888b34e9938/kubernetes-37.0.3-py2.py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/99/55/db07de81b5c630da5cbf5c7df646580ca26dfaefa593667fc6f2fe016d2e/tabulate-0.10.0-py3-none-any.whl
@@ -380,7 +380,7 @@ environments:
       - pypi: https://files.pythonhosted.org/packages/a7/5f/ed01f9a3cdffbd5a008556fc7b2a08ddb1cc6ace7effa7340604b1d16699/docstring_parser-0.18.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/a9/16/7757fb84c819accc7d7e9af5291b261e4abb8627ee040f99e7d35ef2457a/anyio-4.16.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/ad/9b/9fb3585dabcd73a1b2a6267f63f62649347c9e6d072c9fde365b105abb2c/build-1.6.1-py3-none-any.whl
-      - pypi: https://files.pythonhosted.org/packages/af/fb/d5ff6957db5c843151ff13196277bb8e20b2d5db2e2db3e8d051038d888b/pyyaml-6.0.4-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl
+      - pypi: https://files.pythonhosted.org/packages/b0/cb/87908a531cbc239fa86806e3c8ea3ddf3bff1f6b67c3a104e797c2db2f4c/sse_starlette-4.0.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/b1/a8/9c0e83f11fd067d1973e8f801e78d0c2ea1186aef7cd6bf9e7c847c16836/jiter-0.19.0-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.whl
       - pypi: https://files.pythonhosted.org/packages/b3/38/89ba8ad64ae25be8de66a6d463314cf1eb366222074cfda9ee839c56a4b4/mdurl-0.1.2-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/b6/ae/315bbeee126a769cbde43cf4908acb4b40408d8bf8bbf334dd7368d8dadf/pycparser-3.12-py3-none-any.whl
@@ -419,9 +419,9 @@ environments:
       - pypi: https://files.pythonhosted.org/packages/e9/44/75a9c9421471a6c4805dbf2356f7c181a29c1879239abab1ea2cc8f38b40/sniffio-1.3.1-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/ea/73/b5d7be849e1ab0abe43a3f6cf6bcc962b9089173bda24de7a2ee1c5a31f4/aiofile-3.14.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/ec/bc/be583006efe6a5bd50d64d3bbbea90d2bd42a5541868eda4d13359e17d18/httpx2-2.18.1-py3-none-any.whl
+      - pypi: https://files.pythonhosted.org/packages/ef/1b/79540a36ae7a96785e2dab0967fc3462abb9f58cf268b37c56fd16b8c57d/fastmcp_slim-4.2.10-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/ef/4f/86acc28b3406928e44ca805f71bbf1da8ae7ed05f0aa46fad2979c6924fb/pyzotero-1.18.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/ef/55/6dc6d6bb953bdfc52519a0059592c52b6e3b8ad51cf8256dffceb55b0610/setuptools-84.2.1-py3-none-any.whl
-      - pypi: https://files.pythonhosted.org/packages/f0/ac/48ca9fabb8b2c527c317c8cf5676b9e4fafac53b46608d88f7a09639003c/platformdirs-4.15.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/f1/f0/20152aa78eaed1f3546b5ab5694084370244c562f930f74c4ad8a31170dd/opentelemetry_api-1.46.1-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/f5/0e/090c52b122d8ec5fa37942c1410fea9cf04ce98bca0c84dde7f0aa11594d/python_multipart-0.0.34-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/fa/72/83e7c71bfdb1912922b35d53f06171bd31ddb8e812d63b173f3df9083cf4/opentelemetry_exporter_otlp_common-0.67b1-py3-none-any.whl
@@ -460,16 +460,18 @@ environments:
       - pypi: https://files.pythonhosted.org/packages/1b/9e/f748cd64161213adeef83d0cb16cb8ace1e62fa501033acdd9f9341fff57/onnxruntime-1.23.2-cp312-cp312-macosx_13_0_arm64.whl
       - pypi: https://files.pythonhosted.org/packages/1c/cb/2f6aa982e2860c1156830db3da7f823b71784ed7d533ca289ea9b6c6347a/beartype-0.23.1-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/1e/0c/5346358b3a20275d256978c35203ddc2c8617f78c1b23795b79ba22ced6d/dnspython-2.9.2-py3-none-any.whl
+      - pypi: https://files.pythonhosted.org/packages/1e/fc/5edac2d21a132f036a1147082bd341e9b7ed855f17d1079dc012123f5f14/openai-3.69.1-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/20/d7/4a2878f128df729db3ca04e71bfce26405cc2e0c9ebe19c592feeb4c61b9/mcp-2.3.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/23/2a/7db7d97bcb0e3ba7846805b745aa1eb3acbce80f0028c9828056e09b6273/humanfriendly-10.1-py2.py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/24/b6/8e401d20cca4521855cef2a3affa8388391a5cd38d715de324fd4a993d21/scikit_learn-1.10.0-cp312-cp312-macosx_12_0_arm64.whl
       - pypi: https://files.pythonhosted.org/packages/25/88/1d7df7201750b37765ef2b23bc1c526c028dadde80afa0f57a118fc01182/propcache-0.5.4-cp312-cp312-macosx_11_0_arm64.whl
       - pypi: https://files.pythonhosted.org/packages/26/ca/9c420be0671e228fd999fbe79a88194088cddb1a1258fe62518d8c952c49/pymupdf_layout-2.2-py3-none-any.whl
+      - pypi: https://files.pythonhosted.org/packages/27/2d/cbdad25dc8ade52160e1fae87031eec54e819efe1e8d2ea59e7c48428c22/filelock-4.6.1-py3-none-any.whl
+      - pypi: https://files.pythonhosted.org/packages/2a/6c/4df62db7d535c9b55abf7dfc92f86f15234eb82f7f45ce9ffc2be9f70743/urllib3-2.8.1-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/2b/94/5c8a2b50a496b11dd519f4a24cb5496cf125681dd99e94c604ccdea9419a/frozenlist-1.8.0-cp312-cp312-macosx_11_0_arm64.whl
       - pypi: https://files.pythonhosted.org/packages/2c/58/ca301544e1fa93ed4f80d724bf5b194f6e4b945841c5bfd555878eea9fcb/referencing-0.37.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/2c/ab/fc8290c6a4c722e5514d80f62b2dc4c4df1a68a41d1364e625c35990fcf3/overrides-7.7.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/2d/04/542ed33caa08465c47fba4134c07712098d5e9e6948e0694809881ba2c96/regex-2026.12.10-cp312-cp312-macosx_11_0_arm64.whl
-      - pypi: https://files.pythonhosted.org/packages/2f/35/d72bd04a1be8d06047cb25274cd7e3f368b7a0cb8757d47bedc01042fcff/filelock-4.6.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/2f/a9/52b89563d154433d79b51ed1eb4842bf7334cb2696891a7fe135618853d7/python_dateutil-4.0.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/30/a7/caf58945e4b58d65a2e1600a58874c054186ed409c4ea39de423a0862dcb/idna-3.22-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/31/57/9d3eb823a03c33e9d4c810e6a3276e3a6dc820a7fdc0961db2c04e613817/openapi_pydantic-0.6.0-py3-none-any.whl
@@ -482,9 +484,7 @@ environments:
       - pypi: https://files.pythonhosted.org/packages/43/d9/0f83ec8bf969e0f7ecf7f0d75f886a73890bc04e1c8642d5bf2c2bf88a55/caio-1.0.0-cp312-cp312-macosx_11_0_arm64.whl
       - pypi: https://files.pythonhosted.org/packages/43/e3/7d92a15f894aa0c9c4b49b8ee9ac9850d6e63b03c9c32c0367a13ae62209/mpmath-1.3.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/44/e5/0beb9e132c4e38a0729d1c3ebca28b2c2bc23cdc92fa2081c109270f1d24/mmh3-5.3.2-cp312-cp312-macosx_11_0_arm64.whl
-      - pypi: https://files.pythonhosted.org/packages/45/9a/449458319e8dd1277178a39faae3d853395b372f74fdc39b858068cf3649/sse_starlette-3.8.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/47/8d/d529b5d697919ba8c11ad626e835d4039be708a35b0d22de83a269a6682c/pyasn1_modules-0.4.2-py3-none-any.whl
-      - pypi: https://files.pythonhosted.org/packages/48/e5/7b9456f3cf7e2e20dc6c3e47aafb085ed3c5c50215f0c3e32955aac5dc45/google_auth-2.63.6-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/49/7f/8e4e67c45d820ac683a7c99e0542f2f2a30cc7431f1233bda41669edbd29/cryptography-51.0.1-cp311-abi3-macosx_11_0_arm64.whl
       - pypi: https://files.pythonhosted.org/packages/49/d3/b8441a820a491ddfc024b0b0cf0393375b75ea13866d9c66727e54c2fc80/typing_extensions-4.16.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/4a/dd/7d48672ff4fabc8fe51e05575cf47b75cbef640c6fed37f1f9cdd1028ab6/cyclopts-5.7.6-py3-none-any.whl
@@ -513,17 +513,18 @@ environments:
       - pypi: https://files.pythonhosted.org/packages/6f/8b/69e3008d78e5cee2b30183340cc425081b78afc5eff3d080daab0adda9aa/torch-2.11.0-cp312-cp312-macosx_11_0_arm64.whl
       - pypi: https://files.pythonhosted.org/packages/71/43/1947f06babed6b3f1d7f38b0c767f52df66bfb2bc10b468c4a7de9eceff2/aiohappyeyeballs-2.7.1-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/71/46/17f022dd3e953bf20a04a028a21ec746d942f8d2af30fa0f124fa0e6a684/pygments-2.21.0-py3-none-any.whl
-      - pypi: https://files.pythonhosted.org/packages/71/cb/05eb75de120609847368545e6dc8082ed6811b417f31e786e84516203692/openai-3.69.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/74/b6/cff249107473f149c6c916a49cba967379fa63b0a7d2dce6896d6848f0a3/websockets-17.4-cp312-cp312-macosx_11_0_arm64.whl
       - pypi: https://files.pythonhosted.org/packages/75/35/d010c604b27537edf92d6e3cb1cbbf3eede470c735c3b18e58d09567ac42/pymupdf4llm-2.2-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/76/cc/8aca7071a36351c04ebe171b967093ba802a0d871450bc6aba3674d90f49/pymupdf-2.2-cp311-abi3-macosx_11_0_arm64.whl
-      - pypi: https://files.pythonhosted.org/packages/7b/dc/115a27691b95f23fc5eafbc26cbd805570f14c50476480daa8d1d863cb98/fastmcp-4.2.9-py3-none-any.whl
+      - pypi: https://files.pythonhosted.org/packages/77/b5/95a84488e6190a1f99f46d3c22e221014aa99206b00ff92017dd5116a134/fastmcp-4.2.10-py3-none-any.whl
+      - pypi: https://files.pythonhosted.org/packages/7a/f0/f735cbd6be62225e1ad0672eb96840dee2513dbe3ade2b69d69050abf0de/google_auth-2.63.7-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/7e/cd/fe58041e9011f307c490e3e17dd48cc516448f7c698a3f2d9d9d65d7e6a8/networkx-3.7-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/7e/f5/f66802a942d491edb555dd61e3a9961140fd64c90bce1eafd741609d334d/httpcore-1.0.9-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/7f/61/f04912e63702e73fb2a378f9c0a1ad9eb17a334a11a6b3fe1daa593903c2/feedparser-6.0.14-py3-none-any.whl
-      - pypi: https://files.pythonhosted.org/packages/7f/ac/e5e79387d41e5c5ff38219f49774f2e66df446edc7bbecdca31f4e9648ab/fastmcp_slim-4.2.9-py3-none-any.whl
+      - pypi: https://files.pythonhosted.org/packages/7f/ce/807b8c140698bef8dcd0d878ac05772db37971ba7c31f735aaba62632987/platformdirs-4.15.1-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/80/c4/f5af4c1ca8c1eeb2e92ccca14ce8effdeec651d5ab6053c589b074eda6e1/psutil-7.2.2-cp36-abi3-macosx_11_0_arm64.whl
       - pypi: https://files.pythonhosted.org/packages/81/33/efddeeec49af6ddae162e2824c77f8b1136c2ad43ec8d8fec53fb70c93ef/sentence_transformers-6.3.0-py3-none-any.whl
+      - pypi: https://files.pythonhosted.org/packages/81/93/4d85014d2a07677fc6717f6f56d35eb8203961e713d333adffd823cc273a/multidict-7.3.0-cp312-cp312-macosx_11_0_arm64.whl
       - pypi: https://files.pythonhosted.org/packages/82/3b/64d4899d73f91ba49a8c18a8ff3f0ea8f1c1d75481760df8c68ef5235bf5/rich-15.0.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/82/c6/dddba524648da23345e446e6413530474e19e44122dba752d34ae7c4ae57/httpx-0.29.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/85/11/044d1ae1b4ec0d7af88ee5bc91e081be1022533032b906a7bdabdbb60977/pyproject_hooks-1.3.3-py3-none-any.whl
@@ -539,7 +540,6 @@ environments:
       - pypi: https://files.pythonhosted.org/packages/8f/b7/559f59d57d18b44c6d1250d2eeaa676e028b9c527431f5d0736478a73ba1/Unidecode-1.4.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/90/81/ac6a0d064982251856ce009c9e1dd51a34110b3c055aa7d1aad18b4899a3/rpds_py-2026.9.1-cp312-cp312-macosx_11_0_arm64.whl
       - pypi: https://files.pythonhosted.org/packages/91/74/d181ae4bbcaffc48599a4ba001f50ce4c4138461e5609c9bdf1f23c6ea01/whenever-0.11.0-cp312-cp312-macosx_11_0_arm64.whl
-      - pypi: https://files.pythonhosted.org/packages/92/9d/c4e665119135114480843e7ab388fa94d8480650450e6f8e26b70d323a4c/urllib3-2.8.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/92/b5/b96523b6aa727c574d80fe412fdab230b1295dde456a6f461bffb7e60c7a/pybase64-1.5.3-cp312-cp312-macosx_11_0_arm64.whl
       - pypi: https://files.pythonhosted.org/packages/98/17/ed65f84ed5ed6a1e06eb628611b4172e7480fc4ad92594856751a6363cac/orjson-3.13.0-cp312-cp312-macosx_10_15_x86_64.macosx_11_0_arm64.macosx_10_15_universal2.whl
       - pypi: https://files.pythonhosted.org/packages/98/dc/3437018bd8ff7b64cbf17ca58f5fed7c1a5514e53ad728eb3888b34e9938/kubernetes-37.0.3-py2.py3-none-any.whl
@@ -559,6 +559,8 @@ environments:
       - pypi: https://files.pythonhosted.org/packages/a7/a6/ea59e7fc4b80711aa1ca442346c377749495905a92b00eeaf8d4a1af6cd3/grpcio-1.86.1-cp312-cp312-macosx_11_0_universal2.whl
       - pypi: https://files.pythonhosted.org/packages/a9/16/7757fb84c819accc7d7e9af5291b261e4abb8627ee040f99e7d35ef2457a/anyio-4.16.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/ad/9b/9fb3585dabcd73a1b2a6267f63f62649347c9e6d072c9fde365b105abb2c/build-1.6.1-py3-none-any.whl
+      - pypi: https://files.pythonhosted.org/packages/b0/cb/87908a531cbc239fa86806e3c8ea3ddf3bff1f6b67c3a104e797c2db2f4c/sse_starlette-4.0.0-py3-none-any.whl
+      - pypi: https://files.pythonhosted.org/packages/b1/7a/7f92e1d4288a0b20e2657a2438b3d1df8a07bc3c65dc16eed469a0e7bf7e/pyyaml-6.0.5-cp312-cp312-macosx_11_0_arm64.whl
       - pypi: https://files.pythonhosted.org/packages/b2/72/01e49f032bb346e5aaf06c10c74fe8aeec847173adbadd66eb7c53054bf2/tokenizers-0.23.3-cp310-abi3-macosx_11_0_arm64.whl
       - pypi: https://files.pythonhosted.org/packages/b3/38/89ba8ad64ae25be8de66a6d463314cf1eb366222074cfda9ee839c56a4b4/mdurl-0.1.2-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/b6/ae/315bbeee126a769cbde43cf4908acb4b40408d8bf8bbf334dd7368d8dadf/pycparser-3.12-py3-none-any.whl
@@ -566,13 +568,11 @@ environments:
       - pypi: https://files.pythonhosted.org/packages/b8/8b/99e715c59560afa0bf68f21ed16eec794d94293945f57934b70c5255d741/email_validator-2.4.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/ba/7b/5504f91c9c2733f693d7759e50ede5d27119d4da7e5836c46d3b5ff81d56/packaging-26.4-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/be/dd/ee38aec8e09fdf957e50d4085453fbe202f56c6c3b4cf07b81cdb4f09ee9/yarl-1.25.1-cp312-cp312-macosx_11_0_arm64.whl
-      - pypi: https://files.pythonhosted.org/packages/bf/e4/bd8838244fd1309165c79e74af9a6b9e9e42fd0f2c24c75bee665fc9ba69/multidict-7.2.1-cp312-cp312-macosx_11_0_arm64.whl
       - pypi: https://files.pythonhosted.org/packages/c3/49/6b0a22e69c844c0b18cb66c206bdd791693d0cf845badc5f84e6448f2192/tomlkit-0.15.3-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/c4/e3/8caf4188d7daa887f9727dfb5f7c2035d096cc5e92411c4d77e852e71bfa/uvloop-0.24.0-cp312-cp312-macosx_10_13_universal2.whl
       - pypi: https://files.pythonhosted.org/packages/c5/2f/297c88698964b0d8453bd95848228729418334c2754fdeecb0f1de3a4e44/narwhals-2.31.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/c5/3b/91a60d8304276888a5f4cbf0430de9d8fe68e5ac15e0721f858d368c4011/soupsieve-4.1.5-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/c6/3b/df144a2ee54de30605fb046b80c5948dca47499383e5efecfbca3c46c2f7/charset_normalizer-3.5.3-cp312-cp312-macosx_10_13_universal2.whl
-      - pypi: https://files.pythonhosted.org/packages/c7/30/efaabf2d135d11f32cbd4752f3b7df0d592894ee3ca252bbba013a7d5891/pyyaml-6.0.4-cp312-cp312-macosx_11_0_arm64.whl
       - pypi: https://files.pythonhosted.org/packages/c7/8a/894799b485fe9473ad10422a0d9668e53fb78e3a2b5cc6061159572844ad/watchfiles-1.3.0-cp310-abi3-macosx_11_0_arm64.whl
       - pypi: https://files.pythonhosted.org/packages/c7/8e/f75c442209140c8a2bb7615697b98dc3315a131b5a23196ff0357b989b1d/kernels-0.19.1-cp310-abi3-macosx_11_0_arm64.whl
       - pypi: https://files.pythonhosted.org/packages/c9/31/5f0ac2f1a1c67423c995c731a11cd4ad05d081a2be969d74f868bdb9cc70/markdown_it_py-4.3.0-py3-none-any.whl
@@ -597,8 +597,8 @@ environments:
       - pypi: https://files.pythonhosted.org/packages/e9/44/75a9c9421471a6c4805dbf2356f7c181a29c1879239abab1ea2cc8f38b40/sniffio-1.3.1-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/ea/73/b5d7be849e1ab0abe43a3f6cf6bcc962b9089173bda24de7a2ee1c5a31f4/aiofile-3.14.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/ec/bc/be583006efe6a5bd50d64d3bbbea90d2bd42a5541868eda4d13359e17d18/httpx2-2.18.1-py3-none-any.whl
+      - pypi: https://files.pythonhosted.org/packages/ef/1b/79540a36ae7a96785e2dab0967fc3462abb9f58cf268b37c56fd16b8c57d/fastmcp_slim-4.2.10-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/ef/4f/86acc28b3406928e44ca805f71bbf1da8ae7ed05f0aa46fad2979c6924fb/pyzotero-1.18.0-py3-none-any.whl
-      - pypi: https://files.pythonhosted.org/packages/f0/ac/48ca9fabb8b2c527c317c8cf5676b9e4fafac53b46608d88f7a09639003c/platformdirs-4.15.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/f1/f0/20152aa78eaed1f3546b5ab5694084370244c562f930f74c4ad8a31170dd/opentelemetry_api-1.46.1-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/f5/0e/090c52b122d8ec5fa37942c1410fea9cf04ce98bca0c84dde7f0aa11594d/python_multipart-0.0.34-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/f5/b1/fa7c600e7dceae12e9606c7578cbc9ff1e1ed55844883ee5c92205e86226/safetensors-0.8.0-cp310-abi3-macosx_11_0_arm64.whl
@@ -1432,6 +1432,11 @@ packages:
   version: 0.16.0
   sha256: 63cf8bbe7522de3bf65932fda1d9c2772064ffb3dae62d55932da54b31cb6c86
   requires_python: '>=3.8'
+- pypi: https://files.pythonhosted.org/packages/04/ab/fceba584a2f90d2a598200c932c94f1c2ce6f01290a0b0a4971097e46004/pyyaml-6.0.5-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+  name: pyyaml
+  version: 6.0.5
+  sha256: 16aa9de7f6e3f71936a4bd131b00fe968a35c5964ae7a2af6395c69686860426
+  requires_python: '>=3.10'
 - pypi: https://files.pythonhosted.org/packages/05/4a/78c6285577c375e7cf27277ea8ee6961224327f1e1a0c44af5f17f23635c/scipy-1.18.1-cp312-cp312-macosx_12_0_arm64.whl
   name: scipy
   version: 1.18.1
@@ -2103,6 +2108,29 @@ packages:
   - multidict>=4.0
   - propcache>=0.2.1
   requires_python: '>=3.10'
+- pypi: https://files.pythonhosted.org/packages/1e/fc/5edac2d21a132f036a1147082bd341e9b7ed855f17d1079dc012123f5f14/openai-3.69.1-py3-none-any.whl
+  name: openai
+  version: 3.69.1
+  sha256: ce440cf60d8b0725c9cfa0ca086c65eb76faeb98844a6d7a230bf22dfafb728f
+  requires_dist:
+  - anyio>=4.10.0,<5
+  - httpx2>=2.12.0,<3
+  - jiter>=0.16.0,<1
+  - pydantic>=1.10.13,!=2.0.*,!=2.1.*,!=2.2.*,!=2.3.*,<3
+  - sniffio
+  - typing-extensions>=4.14,<5
+  - aiohttp>=3.14.4 ; extra == 'aiohttp'
+  - multidict>=6.9.1 ; extra == 'aiohttp'
+  - yarl>=1.25.1 ; extra == 'aiohttp'
+  - botocore>=1.40.0,<2 ; extra == 'bedrock'
+  - urllib3>=2.7.0,<3 ; extra == 'bedrock'
+  - numpy>=1 ; extra == 'datalib'
+  - pandas>=1.2.3 ; extra == 'datalib'
+  - websockets>=13,<18 ; extra == 'realtime'
+  - google-auth[requests]>=2.36,<3 ; extra == 'vertex'
+  - numpy>=2.0.2 ; extra == 'voice-helpers'
+  - sounddevice>=0.5.1 ; extra == 'voice-helpers'
+  requires_python: '>=3.10'
 - pypi: https://files.pythonhosted.org/packages/20/d7/4a2878f128df729db3ca04e71bfce26405cc2e0c9ebe19c592feeb4c61b9/mcp-2.3.0-py3-none-any.whl
   name: mcp
   version: 2.3.0
@@ -2208,6 +2236,11 @@ packages:
   - pymupdf==2.2
   - pymupdf4llm==2.2
   requires_python: '>=3.11'
+- pypi: https://files.pythonhosted.org/packages/27/2d/cbdad25dc8ade52160e1fae87031eec54e819efe1e8d2ea59e7c48428c22/filelock-4.6.1-py3-none-any.whl
+  name: filelock
+  version: 4.6.1
+  sha256: 0f1ee9110f1af1516e3261b747b6b0e37329f441130399837c305e1d1344a091
+  requires_python: '>=3.11'
 - pypi: https://files.pythonhosted.org/packages/28/50/f203ff3a3ddfe19308efc83c5a3a29ed02bf786732ec35e68bf9162f3365/safetensors-0.8.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
   name: safetensors
   version: 0.8.0
@@ -2250,11 +2283,27 @@ packages:
   - safetensors[numpy] ; extra == 'torch'
   - torch>=2.4 ; extra == 'torch'
   requires_python: '>=3.10'
+- pypi: https://files.pythonhosted.org/packages/2a/6c/4df62db7d535c9b55abf7dfc92f86f15234eb82f7f45ce9ffc2be9f70743/urllib3-2.8.1-py3-none-any.whl
+  name: urllib3
+  version: 2.8.1
+  sha256: 12e17a1ecf5a4b92c85b50e43c624b039033bf0ffadb98f77cd8e53fa57b0435
+  requires_dist:
+  - brotli>=1.2.0 ; platform_python_implementation == 'CPython' and extra == 'brotli'
+  - brotlicffi>=1.2.1.0 ; platform_python_implementation != 'CPython' and extra == 'brotli'
+  - h2>=4,<5 ; extra == 'h2'
+  - pysocks>=1.5.6,!=1.5.7,<2.0 ; extra == 'socks'
+  - backports-zstd>=1.0.0 ; python_full_version < '3.14' and extra == 'zstd'
+  requires_python: '>=3.10'
 - pypi: https://files.pythonhosted.org/packages/2b/94/5c8a2b50a496b11dd519f4a24cb5496cf125681dd99e94c604ccdea9419a/frozenlist-1.8.0-cp312-cp312-macosx_11_0_arm64.whl
   name: frozenlist
   version: 1.8.0
   sha256: f833670942247a14eafbb675458b4e61c82e002a148f49e68257b79296e865c4
   requires_python: '>=3.9'
+- pypi: https://files.pythonhosted.org/packages/2c/42/a54c7a08cddd9822756106e1f686cf1f9563dde4c647fa7efa9ab588cbb4/multidict-7.3.0-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl
+  name: multidict
+  version: 7.3.0
+  sha256: 7705d62c48ea0d9cc287afd34b6d1f8b7dff80251d898c5b657e349f0e4d2630
+  requires_python: '>=3.11'
 - pypi: https://files.pythonhosted.org/packages/2c/58/ca301544e1fa93ed4f80d724bf5b194f6e4b945841c5bfd555878eea9fcb/referencing-0.37.0-py3-none-any.whl
   name: referencing
   version: 0.37.0
@@ -2275,11 +2324,6 @@ packages:
   name: regex
   version: 2026.12.10
   sha256: a1a22e5105fe789e4046465a19eabbc1e78b6ee1a8ee9bf9fd92bbd59ab85ef9
-  requires_python: '>=3.11'
-- pypi: https://files.pythonhosted.org/packages/2f/35/d72bd04a1be8d06047cb25274cd7e3f368b7a0cb8757d47bedc01042fcff/filelock-4.6.0-py3-none-any.whl
-  name: filelock
-  version: 4.6.0
-  sha256: 3ace890db0e3a1ac9491681fc86467f5f48cef4c90ffb82a2692aedd52f6fb15
   requires_python: '>=3.11'
 - pypi: https://files.pythonhosted.org/packages/2f/60/10ed756c1f341eef87fb886cca206cf7e24ff800294aff79833ac87bebc9/bcrypt-5.1.0-cp39-abi3-manylinux_2_28_x86_64.whl
   name: bcrypt
@@ -2330,6 +2374,11 @@ packages:
   version: 8.5.1
   sha256: 8bb5376d2006950386f8c6427613334a2acadc5f559cb80e638d00b4df957e37
   requires_python: '>=3.10'
+- pypi: https://files.pythonhosted.org/packages/33/56/f6f2a1996080f89ccd4390efc4ef9e51b4ddb3aa9b537684c42fb2f8bbb0/multidict-7.3.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+  name: multidict
+  version: 7.3.0
+  sha256: 74345602d05f983cf0aace8a92f5bb47a33c4f3a7a5db57dbfe46850ec75b5b5
+  requires_python: '>=3.11'
 - pypi: https://files.pythonhosted.org/packages/34/4c/adcef1f4e82a2ef69ccd3711d55fc289193d54c4c0ff7a0292a3631db46f/chromadb-1.5.9-cp39-abi3-macosx_11_0_arm64.whl
   name: chromadb
   version: 1.5.9
@@ -2371,6 +2420,11 @@ packages:
   name: nvidia-cusparselt-cu13
   version: 0.8.1
   sha256: 786ce87568c303fadb5afcc7102d454cd3040d75f6f8626f5db460d1871f4dd0
+- pypi: https://files.pythonhosted.org/packages/37/83/ee013fa8db80c6980d0775b3a27f82c29b3fa552da1b1f0a85fc9babaf56/cuda_pathfinder-1.10.0-py3-none-any.whl
+  name: cuda-pathfinder
+  version: 1.10.0
+  sha256: 5eaf5aa3b8c921c4e4434b5e2118409fc3251b0198cd5fa42a6e24bbfac448c3
+  requires_python: '>=3.11'
 - pypi: https://files.pythonhosted.org/packages/38/4e/937bc4d2e6f8ab9664ec79931fbbd69efff47e513ec2924b071e4b0ff774/chromadb-1.5.9-cp39-abi3-manylinux_2_17_aarch64.manylinux2014_aarch64.whl
   name: chromadb
   version: 1.5.9
@@ -2604,11 +2658,6 @@ packages:
   version: 2026.9.1
   sha256: 2693b2728bbcc48d09a981a356954b0c47c53ff25b545856f28a889ea619f69a
   requires_python: '>=3.11'
-- pypi: https://files.pythonhosted.org/packages/43/50/6bd8600b4843f0a9d939e0cc0f4160f4c727bd6c69e4f7e294a1caa93db8/multidict-7.2.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
-  name: multidict
-  version: 7.2.1
-  sha256: 1fb8c1a3480c130c3a6422d5f16f3cad6552bf08c2089dd288ba7134649183b5
-  requires_python: '>=3.11'
 - pypi: https://files.pythonhosted.org/packages/43/d9/0f83ec8bf969e0f7ecf7f0d75f886a73890bc04e1c8642d5bf2c2bf88a55/caio-1.0.0-cp312-cp312-macosx_11_0_arm64.whl
   name: caio
   version: 1.0.0
@@ -2663,22 +2712,6 @@ packages:
   - matplotlib==3.10.9 ; extra == 'plot'
   - pandas==3.0.1 ; extra == 'plot'
   requires_python: '>=3.10'
-- pypi: https://files.pythonhosted.org/packages/45/9a/449458319e8dd1277178a39faae3d853395b372f74fdc39b858068cf3649/sse_starlette-3.8.0-py3-none-any.whl
-  name: sse-starlette
-  version: 3.8.0
-  sha256: c368af8b8ce94ec2d61fd4ac0fb9203c4278ca963db27f1d084906dea9b771f0
-  requires_dist:
-  - starlette>=0.49.1
-  - anyio>=4.7.0
-  - uvicorn>=0.34.0 ; extra == 'examples'
-  - fastapi>=0.115.12 ; extra == 'examples'
-  - pydantic>=2 ; extra == 'examples'
-  - sqlalchemy[asyncio]>=2.0.41 ; extra == 'examples-db'
-  - aiosqlite>=0.21.0 ; extra == 'examples-db'
-  - uvicorn>=0.34.0 ; extra == 'uvicorn'
-  - granian>=2.3.1 ; extra == 'granian'
-  - daphne>=4.2.0 ; extra == 'daphne'
-  requires_python: '>=3.11'
 - pypi: https://files.pythonhosted.org/packages/46/07/5d1a151bc11600434fe799e73abfc6a4d463d02e149a20e47c59d3a985ae/orjson-3.13.0-cp312-cp312-manylinux_2_17_aarch64.manylinux2014_aarch64.whl
   name: orjson
   version: 3.13.0
@@ -2706,48 +2739,6 @@ packages:
   requires_dist:
   - pyasn1>=0.6.1,<0.7.0
   requires_python: '>=3.8'
-- pypi: https://files.pythonhosted.org/packages/48/e5/7b9456f3cf7e2e20dc6c3e47aafb085ed3c5c50215f0c3e32955aac5dc45/google_auth-2.63.6-py3-none-any.whl
-  name: google-auth
-  version: 2.63.6
-  sha256: c42e7b4d62e15881fd41c222faa23b282c50b49814402c06f1dbe19619505606
-  requires_dist:
-  - pyasn1-modules>=0.2.1
-  - cryptography>=38.0.3 ; python_full_version < '3.14'
-  - cryptography>=41.0.5 ; python_full_version >= '3.14'
-  - cryptography>=38.0.3 ; python_full_version < '3.14' and extra == 'cryptography'
-  - cryptography>=41.0.5 ; python_full_version >= '3.14' and extra == 'cryptography'
-  - cryptography>=38.0.3 ; python_full_version < '3.14' and extra == 'pyopenssl'
-  - cryptography>=41.0.5 ; python_full_version >= '3.14' and extra == 'pyopenssl'
-  - aiohttp>=3.8.0,<4.0.0 ; python_full_version < '3.14' and extra == 'aiohttp'
-  - aiohttp>=3.9.0,<4.0.0 ; python_full_version >= '3.14' and extra == 'aiohttp'
-  - requests>=2.30.0,<3.0.0 ; extra == 'aiohttp'
-  - cryptography>=38.0.3 ; python_full_version < '3.14' and extra == 'enterprise-cert'
-  - cryptography>=41.0.5 ; python_full_version >= '3.14' and extra == 'enterprise-cert'
-  - pyjwt>=2.0 ; extra == 'pyjwt'
-  - pyu2f>=0.1.5 ; extra == 'reauth'
-  - requests>=2.30.0,<3.0.0 ; extra == 'requests'
-  - grpcio>=1.59.0,<2.0.0 ; python_full_version < '3.14' and extra == 'testing'
-  - grpcio>=1.75.1,<2.0.0 ; python_full_version >= '3.14' and extra == 'testing'
-  - flask ; extra == 'testing'
-  - freezegun ; extra == 'testing'
-  - pyjwt>=2.0 ; extra == 'testing'
-  - pytest ; extra == 'testing'
-  - pytest-cov ; extra == 'testing'
-  - pytest-localserver ; extra == 'testing'
-  - pyu2f>=0.1.5 ; extra == 'testing'
-  - responses ; extra == 'testing'
-  - urllib3>=1.26.15,<3.0.0 ; extra == 'testing'
-  - packaging>=20.0 ; extra == 'testing'
-  - aiohttp>=3.8.0,<4.0.0 ; python_full_version < '3.14' and extra == 'testing'
-  - aiohttp>=3.9.0,<4.0.0 ; python_full_version >= '3.14' and extra == 'testing'
-  - requests>=2.30.0,<3.0.0 ; extra == 'testing'
-  - aioresponses ; extra == 'testing'
-  - pytest-asyncio ; extra == 'testing'
-  - urllib3>=1.26.15,<3.0.0 ; extra == 'urllib3'
-  - packaging>=20.0 ; extra == 'urllib3'
-  - grpcio>=1.59.0,<2.0.0 ; python_full_version < '3.14' and extra == 'grpc'
-  - grpcio>=1.75.1,<2.0.0 ; python_full_version >= '3.14' and extra == 'grpc'
-  requires_python: '>=3.10'
 - pypi: https://files.pythonhosted.org/packages/49/7f/8e4e67c45d820ac683a7c99e0542f2f2a30cc7431f1233bda41669edbd29/cryptography-51.0.1-cp311-abi3-macosx_11_0_arm64.whl
   name: cryptography
   version: 51.0.1
@@ -3055,11 +3046,6 @@ packages:
   - sphinxcontrib-asyncio~=0.3.0 ; extra == 'docs'
   - sphinx-rtd-theme~=0.5.2 ; extra == 'docs'
   requires_python: '>=3.9'
-- pypi: https://files.pythonhosted.org/packages/62/8e/e6101ff068e7e78b362879ffc0c7cbfe68c9742943c9b034f009fe19f88f/cuda_pathfinder-1.9.1-py3-none-any.whl
-  name: cuda-pathfinder
-  version: 1.9.1
-  sha256: b743c132f90ad2d1e71d43fd28f31ebcde518f943e50fd44aca62b2a80d5230d
-  requires_python: '>=3.11'
 - pypi: https://files.pythonhosted.org/packages/62/a1/3d680cbfd5f4b8f15abc1d571870c5fc3e594bb582bc3b64ea099db13e56/jinja2-3.1.6-py3-none-any.whl
   name: jinja2
   version: 3.1.6
@@ -3307,6 +3293,11 @@ packages:
   version: 2026.11.20
   sha256: 7422df25243767b9877031a2248cb14d09ddac9beee846f4cef3d5c9191d488f
   requires_python: '>=3.7'
+- pypi: https://files.pythonhosted.org/packages/6d/43/ac844358abf2146e2a1d89981af725d447dcce9a4dcd28e817a9f0c0c403/pyyaml-6.0.5-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl
+  name: pyyaml
+  version: 6.0.5
+  sha256: aabd838ca752102019b47c6306198daae637831f1baa181ffbeb6d4f14ac612d
+  requires_python: '>=3.10'
 - pypi: https://files.pythonhosted.org/packages/6e/08/86eee736b37e75bea39286205eb2a8e1c5defad63de7ec86bb6cd8b02a86/pymupdf-2.2-cp311-abi3-manylinux_2_28_x86_64.whl
   name: pymupdf
   version: '2.2'
@@ -3381,34 +3372,6 @@ packages:
   requires_dist:
   - colorama>=0.4.6 ; extra == 'windows-terminal'
   requires_python: '>=3.9'
-- pypi: https://files.pythonhosted.org/packages/71/cb/05eb75de120609847368545e6dc8082ed6811b417f31e786e84516203692/openai-3.69.0-py3-none-any.whl
-  name: openai
-  version: 3.69.0
-  sha256: df0a36baee20ffaa417e203c636229ff2d20680d9d2ca3d94652d028fc952589
-  requires_dist:
-  - anyio>=4.10.0,<5
-  - httpx2>=2.12.0,<3
-  - jiter>=0.16.0,<1
-  - pydantic>=1.10.13,!=2.0.*,!=2.1.*,!=2.2.*,!=2.3.*,<3
-  - sniffio
-  - typing-extensions>=4.14,<5
-  - aiohttp>=3.14.4 ; extra == 'aiohttp'
-  - multidict>=6.9.1 ; extra == 'aiohttp'
-  - yarl>=1.25.1 ; extra == 'aiohttp'
-  - botocore>=1.40.0,<2 ; extra == 'bedrock'
-  - urllib3>=2.7.0,<3 ; extra == 'bedrock'
-  - numpy>=1 ; extra == 'datalib'
-  - pandas>=1.2.3 ; extra == 'datalib'
-  - websockets>=13,<18 ; extra == 'realtime'
-  - google-auth[requests]>=2.36,<3 ; extra == 'vertex'
-  - numpy>=2.0.2 ; extra == 'voice-helpers'
-  - sounddevice>=0.5.1 ; extra == 'voice-helpers'
-  requires_python: '>=3.10'
-- pypi: https://files.pythonhosted.org/packages/72/13/c081a1af93258029471636ea1c741141ece10f1045578a5f73ba99b694a0/multidict-7.2.1-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl
-  name: multidict
-  version: 7.2.1
-  sha256: fa0ecd064b0ae18d235283abb5adbc4e07304dba8f2aa7c0d61f28bebcc70d4c
-  requires_python: '>=3.11'
 - pypi: https://files.pythonhosted.org/packages/73/a6/9095927cadc099ad7d101027e3a0a02e919d5c6a51ded17a8df5f857c828/uvloop-0.24.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
   name: uvloop
   version: 0.24.0
@@ -3501,22 +3464,64 @@ packages:
   - tabulate
   - pymupdf4llm==2.2
   requires_python: '>=3.11'
-- pypi: https://files.pythonhosted.org/packages/7b/dc/115a27691b95f23fc5eafbc26cbd805570f14c50476480daa8d1d863cb98/fastmcp-4.2.9-py3-none-any.whl
+- pypi: https://files.pythonhosted.org/packages/77/b5/95a84488e6190a1f99f46d3c22e221014aa99206b00ff92017dd5116a134/fastmcp-4.2.10-py3-none-any.whl
   name: fastmcp
-  version: 4.2.9
-  sha256: 97cf622fd6a874cabc6e12084ce27d2393f18be254441c00cb2029173e010592
+  version: 4.2.10
+  sha256: 1a1d4388480eb09ea4597a414cf3400b89bd06d12d9d47d4ac70fc072964deb6
   requires_dist:
-  - fastmcp-slim[client,server]==4.2.9
-  - fastmcp-slim[anthropic]==4.2.9 ; extra == 'anthropic'
-  - fastmcp-slim[apps]==4.2.9 ; extra == 'apps'
-  - fastmcp-slim[azure]==4.2.9 ; extra == 'azure'
-  - fastmcp-slim[code-mode]==4.2.9 ; extra == 'code-mode'
-  - fastmcp-events==4.2.9 ; extra == 'events'
-  - fastmcp-slim[gemini]==4.2.9 ; extra == 'gemini'
-  - fastmcp-slim[jev]==4.2.9 ; extra == 'jev'
-  - fastmcp-slim[openai]==4.2.9 ; extra == 'openai'
-  - fastmcp-tasks==4.2.9 ; extra == 'tasks'
+  - fastmcp-slim[client,server]==4.2.10
+  - fastmcp-slim[anthropic]==4.2.10 ; extra == 'anthropic'
+  - fastmcp-slim[apps]==4.2.10 ; extra == 'apps'
+  - fastmcp-slim[azure]==4.2.10 ; extra == 'azure'
+  - fastmcp-slim[code-mode]==4.2.10 ; extra == 'code-mode'
+  - fastmcp-events==4.2.10 ; extra == 'events'
+  - fastmcp-slim[gemini]==4.2.10 ; extra == 'gemini'
+  - fastmcp-slim[jev]==4.2.10 ; extra == 'jev'
+  - fastmcp-slim[openai]==4.2.10 ; extra == 'openai'
+  - fastmcp-tasks==4.2.10 ; extra == 'tasks'
   requires_python: '>=3.11'
+- pypi: https://files.pythonhosted.org/packages/7a/f0/f735cbd6be62225e1ad0672eb96840dee2513dbe3ade2b69d69050abf0de/google_auth-2.63.7-py3-none-any.whl
+  name: google-auth
+  version: 2.63.7
+  sha256: f16b9bebc3ce358cbc1196d2ce052c8aad0742a0ab869ec07f85de586abb6058
+  requires_dist:
+  - pyasn1-modules>=0.2.1
+  - cryptography>=38.0.3 ; python_full_version < '3.14'
+  - cryptography>=41.0.5 ; python_full_version >= '3.14'
+  - cryptography>=38.0.3 ; python_full_version < '3.14' and extra == 'cryptography'
+  - cryptography>=41.0.5 ; python_full_version >= '3.14' and extra == 'cryptography'
+  - cryptography>=38.0.3 ; python_full_version < '3.14' and extra == 'pyopenssl'
+  - cryptography>=41.0.5 ; python_full_version >= '3.14' and extra == 'pyopenssl'
+  - aiohttp>=3.8.0,<4.0.0 ; python_full_version < '3.14' and extra == 'aiohttp'
+  - aiohttp>=3.9.0,<4.0.0 ; python_full_version >= '3.14' and extra == 'aiohttp'
+  - requests>=2.30.0,<3.0.0 ; extra == 'aiohttp'
+  - cryptography>=38.0.3 ; python_full_version < '3.14' and extra == 'enterprise-cert'
+  - cryptography>=41.0.5 ; python_full_version >= '3.14' and extra == 'enterprise-cert'
+  - pyjwt>=2.0 ; extra == 'pyjwt'
+  - pyu2f>=0.1.5 ; extra == 'reauth'
+  - requests>=2.30.0,<3.0.0 ; extra == 'requests'
+  - grpcio>=1.59.0,<2.0.0 ; python_full_version < '3.14' and extra == 'testing'
+  - grpcio>=1.75.1,<2.0.0 ; python_full_version >= '3.14' and extra == 'testing'
+  - flask ; extra == 'testing'
+  - freezegun ; extra == 'testing'
+  - pyjwt>=2.0 ; extra == 'testing'
+  - pytest ; extra == 'testing'
+  - pytest-cov ; extra == 'testing'
+  - pytest-localserver ; extra == 'testing'
+  - pyu2f>=0.1.5 ; extra == 'testing'
+  - responses ; extra == 'testing'
+  - urllib3>=1.26.15,<3.0.0 ; extra == 'testing'
+  - packaging>=20.0 ; extra == 'testing'
+  - aiohttp>=3.8.0,<4.0.0 ; python_full_version < '3.14' and extra == 'testing'
+  - aiohttp>=3.9.0,<4.0.0 ; python_full_version >= '3.14' and extra == 'testing'
+  - requests>=2.30.0,<3.0.0 ; extra == 'testing'
+  - aioresponses ; extra == 'testing'
+  - pytest-asyncio ; extra == 'testing'
+  - urllib3>=1.26.15,<3.0.0 ; extra == 'urllib3'
+  - packaging>=20.0 ; extra == 'urllib3'
+  - grpcio>=1.59.0,<2.0.0 ; python_full_version < '3.14' and extra == 'grpc'
+  - grpcio>=1.75.1,<2.0.0 ; python_full_version >= '3.14' and extra == 'grpc'
+  requires_python: '>=3.10'
 - pypi: https://files.pythonhosted.org/packages/7e/cd/fe58041e9011f307c490e3e17dd48cc516448f7c698a3f2d9d9d65d7e6a8/networkx-3.7-py3-none-any.whl
   name: networkx
   version: '3.7'
@@ -3581,68 +3586,10 @@ packages:
   requires_dist:
   - feedparser-sgmllib>=2,<3
   requires_python: '>=3.10'
-- pypi: https://files.pythonhosted.org/packages/7f/ac/e5e79387d41e5c5ff38219f49774f2e66df446edc7bbecdca31f4e9648ab/fastmcp_slim-4.2.9-py3-none-any.whl
-  name: fastmcp-slim
-  version: 4.2.9
-  sha256: 7c81ff1d128a34d869b904d2533a892f002342f93ad86826f6b1c124c16fb5ac
-  requires_dist:
-  - mcp-types>=2.0.0,<3.0.0
-  - platformdirs>=4.0.0
-  - pydantic-settings>=2.0.0
-  - pydantic[email]>=2.12.0
-  - python-dotenv>=1.1.0
-  - rich>=13.9.4
-  - typing-extensions>=4.0.0
-  - anthropic>=0.48.0,<2 ; extra == 'anthropic'
-  - certifi>=2026.10.19 ; extra == 'anthropic'
-  - prefab-ui>=0.18.0 ; extra == 'apps'
-  - azure-identity>=1.16.0 ; extra == 'azure'
-  - certifi>=2026.10.19 ; extra == 'azure'
-  - pyjwt>=2.12.0 ; extra == 'azure'
-  - beartype>=0.23.0rc2 ; python_full_version >= '3.15' and extra == 'client'
-  - exceptiongroup>=1.2.2 ; extra == 'client'
-  - httpx2>=2.5.0 ; extra == 'client'
-  - mcp>=2.3.0,<3.0.0 ; extra == 'client'
-  - opentelemetry-api>=1.45.2 ; extra == 'client'
-  - py-key-value-aio[filetree,memory]>=0.4.6,<0.6.0 ; extra == 'client'
-  - pyyaml>=6.0,<7.0 ; extra == 'client'
-  - starlette>=1.0.1 ; extra == 'client'
-  - pydantic-monty>=1.1,<2 ; extra == 'code-mode'
-  - certifi>=2026.10.19 ; extra == 'gemini'
-  - google-genai>=1.18.0 ; extra == 'gemini'
-  - jsonref>=1.1.0 ; extra == 'gemini'
-  - typesafe-sdk>=0.5.7 ; extra == 'jev'
-  - exceptiongroup>=1.2.2 ; extra == 'mcp'
-  - httpx2>=2.5.0 ; extra == 'mcp'
-  - mcp>=2.3.0,<3.0.0 ; extra == 'mcp'
-  - opentelemetry-api>=1.45.2 ; extra == 'mcp'
-  - pyyaml>=6.0,<7.0 ; extra == 'mcp'
-  - starlette>=1.0.1 ; extra == 'mcp'
-  - certifi>=2026.10.19 ; extra == 'openai'
-  - openai>=1.102.0 ; extra == 'openai'
-  - beartype>=0.23.0rc2 ; python_full_version >= '3.15' and extra == 'server'
-  - certifi>=2026.10.19 ; extra == 'server'
-  - cyclopts>=4.0.0 ; extra == 'server'
-  - exceptiongroup>=1.2.2 ; extra == 'server'
-  - griffelib>=2.0.0 ; extra == 'server'
-  - httpx2>=2.5.0 ; extra == 'server'
-  - joserfc>=1.7.6 ; extra == 'server'
-  - jsonref>=1.1.0 ; extra == 'server'
-  - jsonschema-path>=0.3.4 ; extra == 'server'
-  - jsonschema>=4.20.0 ; extra == 'server'
-  - mcp>=2.3.0,<3.0.0 ; extra == 'server'
-  - openapi-pydantic>=0.6.0 ; extra == 'server'
-  - opentelemetry-api>=1.45.2 ; extra == 'server'
-  - packaging>=24.0 ; extra == 'server'
-  - py-key-value-aio[filetree,memory]>=0.4.6,<0.6.0 ; extra == 'server'
-  - pyperclip>=1.9.0 ; extra == 'server'
-  - python-multipart>=0.0.26 ; extra == 'server'
-  - pyyaml>=6.0,<7.0 ; extra == 'server'
-  - starlette>=1.0.1 ; extra == 'server'
-  - uncalled-for>=0.6.1 ; extra == 'server'
-  - uvicorn>=0.35 ; extra == 'server'
-  - watchfiles>=1.0.0 ; extra == 'server'
-  - websockets>=15.0.1 ; extra == 'server'
+- pypi: https://files.pythonhosted.org/packages/7f/ce/807b8c140698bef8dcd0d878ac05772db37971ba7c31f735aaba62632987/platformdirs-4.15.1-py3-none-any.whl
+  name: platformdirs
+  version: 4.15.1
+  sha256: 0240841bd188c9faa801d410c660650f3996f9e88c630ac94a3e7d9649f0b630
   requires_python: '>=3.11'
 - pypi: https://files.pythonhosted.org/packages/80/8f/a699c0a3342b6768ea37952b741634fc60bf541ded9da81ab92daba1f41a/cryptography-51.0.1-cp311-abi3-manylinux_2_28_x86_64.whl
   name: cryptography
@@ -3743,6 +3690,11 @@ packages:
   - faiss-cpu ; extra == 'dev'
   - usearch ; extra == 'dev'
   requires_python: '>=3.10'
+- pypi: https://files.pythonhosted.org/packages/81/93/4d85014d2a07677fc6717f6f56d35eb8203961e713d333adffd823cc273a/multidict-7.3.0-cp312-cp312-macosx_11_0_arm64.whl
+  name: multidict
+  version: 7.3.0
+  sha256: 9e257e193b5fbea8935d424ee6cf514c13c86c3e4781409438f8ab639e02f2bc
+  requires_python: '>=3.11'
 - pypi: https://files.pythonhosted.org/packages/81/dc/9a056ef9bd05c55ddaed3afce160702e4ce8303b9ec1b38066044c18dcd2/nvidia_cuda_cccl-13.3.5.0.6-py3-none-manylinux2014_aarch64.manylinux_2_17_aarch64.whl
   name: nvidia-cuda-cccl
   version: 13.3.5.0.6
@@ -3966,27 +3918,11 @@ packages:
   - sigstore>=4,<5 ; extra == 'sigstore'
   - torch ; extra == 'torch'
   requires_python: '>=3.10'
-- pypi: https://files.pythonhosted.org/packages/92/9d/c4e665119135114480843e7ab388fa94d8480650450e6f8e26b70d323a4c/urllib3-2.8.0-py3-none-any.whl
-  name: urllib3
-  version: 2.8.0
-  sha256: 0cf3cae568d36aa9576b28dfb35f11328f1cb974ca7647d9475ebb86c75ac6e3
-  requires_dist:
-  - brotli>=1.2.0 ; platform_python_implementation == 'CPython' and extra == 'brotli'
-  - brotlicffi>=1.2.0.0 ; platform_python_implementation != 'CPython' and extra == 'brotli'
-  - h2>=4,<5 ; extra == 'h2'
-  - pysocks>=1.5.6,!=1.5.7,<2.0 ; extra == 'socks'
-  - backports-zstd>=1.0.0 ; python_full_version < '3.14' and extra == 'zstd'
-  requires_python: '>=3.10'
 - pypi: https://files.pythonhosted.org/packages/92/b5/b96523b6aa727c574d80fe412fdab230b1295dde456a6f461bffb7e60c7a/pybase64-1.5.3-cp312-cp312-macosx_11_0_arm64.whl
   name: pybase64
   version: 1.5.3
   sha256: d865e2b173952c46f9bb45aba87d588202167e364f7341c62a630d140dcf2d1c
   requires_python: '>=3.9'
-- pypi: https://files.pythonhosted.org/packages/94/80/1d27f7084b983b7cfd1fb35e65a38276d9eddfdcdabc0922bb26cf9521bc/pyyaml-6.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
-  name: pyyaml
-  version: 6.0.4
-  sha256: 93bfb2459195406a518e2f487a9bbf01df240175f31e06f5a252ac6734c7bbf0
-  requires_python: '>=3.10'
 - pypi: https://files.pythonhosted.org/packages/95/4c/3ecc59c99c28652d8d08d9b5be65770a14d2cadc616dad94224cee2b0e7e/httptools-0.9.0-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl
   name: httptools
   version: 0.9.0
@@ -4246,10 +4182,26 @@ packages:
   - narwhals>=2.0.1
   - threadpoolctl>=3.5.0
   requires_python: '>=3.12'
-- pypi: https://files.pythonhosted.org/packages/af/fb/d5ff6957db5c843151ff13196277bb8e20b2d5db2e2db3e8d051038d888b/pyyaml-6.0.4-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl
+- pypi: https://files.pythonhosted.org/packages/b0/cb/87908a531cbc239fa86806e3c8ea3ddf3bff1f6b67c3a104e797c2db2f4c/sse_starlette-4.0.0-py3-none-any.whl
+  name: sse-starlette
+  version: 4.0.0
+  sha256: 4bddbf7f188d263a608ad0d210728bd58149dee50a8f857a0ca608bcf8c199a6
+  requires_dist:
+  - starlette>=0.49.1
+  - anyio>=4.7.0
+  - uvicorn>=0.34.0 ; extra == 'examples'
+  - fastapi>=0.115.12 ; extra == 'examples'
+  - pydantic>=2 ; extra == 'examples'
+  - sqlalchemy[asyncio]>=2.0.41 ; extra == 'examples-db'
+  - aiosqlite>=0.21.0 ; extra == 'examples-db'
+  - uvicorn>=0.34.0 ; extra == 'uvicorn'
+  - granian>=2.3.1 ; extra == 'granian'
+  - daphne>=4.2.0 ; extra == 'daphne'
+  requires_python: '>=3.11'
+- pypi: https://files.pythonhosted.org/packages/b1/7a/7f92e1d4288a0b20e2657a2438b3d1df8a07bc3c65dc16eed469a0e7bf7e/pyyaml-6.0.5-cp312-cp312-macosx_11_0_arm64.whl
   name: pyyaml
-  version: 6.0.4
-  sha256: 45e37dd647db9d67b757444c74060c064ace5fdaa08f42bf4fda3812275d423e
+  version: 6.0.5
+  sha256: 33484b3c959ab405a3b120f664b0d8eb6aeae302b4e3fe3eab0e558d9eac7b5c
   requires_python: '>=3.10'
 - pypi: https://files.pythonhosted.org/packages/b1/a8/9c0e83f11fd067d1973e8f801e78d0c2ea1186aef7cd6bf9e7c847c16836/jiter-0.19.0-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.whl
   name: jiter
@@ -4445,11 +4397,6 @@ packages:
   - multidict>=4.0
   - propcache>=0.2.1
   requires_python: '>=3.10'
-- pypi: https://files.pythonhosted.org/packages/bf/e4/bd8838244fd1309165c79e74af9a6b9e9e42fd0f2c24c75bee665fc9ba69/multidict-7.2.1-cp312-cp312-macosx_11_0_arm64.whl
-  name: multidict
-  version: 7.2.1
-  sha256: d37773029ba034a2cc970b6eeb67dad3bff9d894393c51f6bb1c6b4f563a032c
-  requires_python: '>=3.11'
 - pypi: https://files.pythonhosted.org/packages/c2/22/82184e9a5b50a4a298e9f8fe0bd8cfc483672dbfea8a3b57c78e2376b139/numpy-2.5.5-cp312-cp312-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl
   name: numpy
   version: 2.5.5
@@ -4524,11 +4471,6 @@ packages:
   version: 3.5.3
   sha256: 92bf85ecec3ad6374ae50d870bd1deb34de12bc1158b5fd09036d4c435c6f58c
   requires_python: '>=3.7'
-- pypi: https://files.pythonhosted.org/packages/c7/30/efaabf2d135d11f32cbd4752f3b7df0d592894ee3ca252bbba013a7d5891/pyyaml-6.0.4-cp312-cp312-macosx_11_0_arm64.whl
-  name: pyyaml
-  version: 6.0.4
-  sha256: 4d30c2f186612bd2f9f07c08a4c96721af59cfc8da3ec7cb27dfa2834e8bb019
-  requires_python: '>=3.10'
 - pypi: https://files.pythonhosted.org/packages/c7/8a/894799b485fe9473ad10422a0d9668e53fb78e3a2b5cc6061159572844ad/watchfiles-1.3.0-cp310-abi3-macosx_11_0_arm64.whl
   name: watchfiles
   version: 1.3.0
@@ -5129,6 +5071,71 @@ packages:
   - wsproto>=1.2 ; extra == 'ws'
   - backports-zstd>=1.0.0 ; python_full_version < '3.14' and extra == 'zstd'
   requires_python: '>=3.11'
+- pypi: https://files.pythonhosted.org/packages/ef/1b/79540a36ae7a96785e2dab0967fc3462abb9f58cf268b37c56fd16b8c57d/fastmcp_slim-4.2.10-py3-none-any.whl
+  name: fastmcp-slim
+  version: 4.2.10
+  sha256: 9f766c00705f6922cd005a5d177439dc7957538ef4870457b9ca7b85b918b2d5
+  requires_dist:
+  - mcp-types>=2.0.0,<3.0.0
+  - platformdirs>=4.0.0
+  - pydantic-settings>=2.0.0
+  - pydantic>=2.12.0
+  - python-dotenv>=1.1.0
+  - rich>=13.9.4
+  - typing-extensions>=4.0.0
+  - anthropic>=0.48.0,<2 ; extra == 'anthropic'
+  - certifi>=2026.10.19 ; extra == 'anthropic'
+  - prefab-ui>=0.18.0 ; extra == 'apps'
+  - azure-identity>=1.16.0 ; extra == 'azure'
+  - certifi>=2026.10.19 ; extra == 'azure'
+  - pyjwt>=2.12.0 ; extra == 'azure'
+  - beartype>=0.23.0rc2 ; python_full_version >= '3.15' and extra == 'client'
+  - email-validator>=2.0.0 ; extra == 'client'
+  - exceptiongroup>=1.2.2 ; extra == 'client'
+  - httpx2>=2.5.0 ; extra == 'client'
+  - mcp>=2.3.0,<3.0.0 ; extra == 'client'
+  - opentelemetry-api>=1.45.2 ; extra == 'client'
+  - packaging>=24.0 ; extra == 'client'
+  - py-key-value-aio[filetree,memory]>=0.4.6,<0.6.0 ; extra == 'client'
+  - pyyaml>=6.0,<7.0 ; extra == 'client'
+  - starlette>=1.0.1 ; extra == 'client'
+  - pydantic-monty>=1.1,<2 ; extra == 'code-mode'
+  - certifi>=2026.10.19 ; extra == 'gemini'
+  - google-genai>=1.18.0 ; extra == 'gemini'
+  - jsonref>=1.1.0 ; extra == 'gemini'
+  - typesafe-sdk>=0.5.7 ; extra == 'jev'
+  - exceptiongroup>=1.2.2 ; extra == 'mcp'
+  - httpx2>=2.5.0 ; extra == 'mcp'
+  - mcp>=2.3.0,<3.0.0 ; extra == 'mcp'
+  - opentelemetry-api>=1.45.2 ; extra == 'mcp'
+  - pyyaml>=6.0,<7.0 ; extra == 'mcp'
+  - starlette>=1.0.1 ; extra == 'mcp'
+  - certifi>=2026.10.19 ; extra == 'openai'
+  - openai>=1.102.0 ; extra == 'openai'
+  - beartype>=0.23.0rc2 ; python_full_version >= '3.15' and extra == 'server'
+  - certifi>=2026.10.19 ; extra == 'server'
+  - cyclopts>=4.0.0 ; extra == 'server'
+  - exceptiongroup>=1.2.2 ; extra == 'server'
+  - griffelib>=2.0.0 ; extra == 'server'
+  - httpx2>=2.5.0 ; extra == 'server'
+  - joserfc>=1.7.6 ; extra == 'server'
+  - jsonref>=1.1.0 ; extra == 'server'
+  - jsonschema-path>=0.3.4 ; extra == 'server'
+  - jsonschema>=4.20.0 ; extra == 'server'
+  - mcp>=2.3.0,<3.0.0 ; extra == 'server'
+  - openapi-pydantic>=0.6.0 ; extra == 'server'
+  - opentelemetry-api>=1.45.2 ; extra == 'server'
+  - packaging>=24.0 ; extra == 'server'
+  - py-key-value-aio[filetree,memory]>=0.4.6,<0.6.0 ; extra == 'server'
+  - pyperclip>=1.9.0 ; extra == 'server'
+  - python-multipart>=0.0.26 ; extra == 'server'
+  - pyyaml>=6.0,<7.0 ; extra == 'server'
+  - starlette>=1.0.1 ; extra == 'server'
+  - uncalled-for>=0.6.1 ; extra == 'server'
+  - uvicorn>=0.35 ; extra == 'server'
+  - watchfiles>=1.0.0 ; extra == 'server'
+  - websockets>=15.0.1 ; extra == 'server'
+  requires_python: '>=3.11'
 - pypi: https://files.pythonhosted.org/packages/ef/4f/86acc28b3406928e44ca805f71bbf1da8ae7ed05f0aa46fad2979c6924fb/pyzotero-1.18.0-py3-none-any.whl
   name: pyzotero
   version: 1.18.0
@@ -5198,11 +5205,6 @@ packages:
   - importlib-metadata>=7.0.2 ; python_full_version < '3.10' and extra == 'type'
   - jaraco-develop>=7.21 ; sys_platform != 'cygwin' and extra == 'type'
   requires_python: '>=3.10'
-- pypi: https://files.pythonhosted.org/packages/f0/ac/48ca9fabb8b2c527c317c8cf5676b9e4fafac53b46608d88f7a09639003c/platformdirs-4.15.0-py3-none-any.whl
-  name: platformdirs
-  version: 4.15.0
-  sha256: 163c3011ee2daaa9d328c98cbab692058fc4e2e1a87493ce6297cb799624cfd7
-  requires_python: '>=3.11'
 - pypi: https://files.pythonhosted.org/packages/f1/f0/20152aa78eaed1f3546b5ab5694084370244c562f930f74c4ad8a31170dd/opentelemetry_api-1.46.1-py3-none-any.whl
   name: opentelemetry-api
   version: 1.46.1

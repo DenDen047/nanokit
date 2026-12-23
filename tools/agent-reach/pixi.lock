@@ -49,7 +49,7 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/linux-64/libuv-1.52.1-h280c20c_1.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/libzlib-1.3.2-hc0fcb76_4.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/ncurses-6.6-hdb14827_1.conda
-      - conda: https://conda.anaconda.org/conda-forge/linux-64/nodejs-26.14.0-hcdbb10b_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/linux-64/nodejs-26.15.0-hcdbb10b_0.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/openssl-3.6.5-h781a0a9_0.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/python-3.15.3-hbb36913_100_cp315.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/tk-8.6.13-noxft_h1df4ec4_4.conda
@@ -98,7 +98,7 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/libuv-1.52.1-h80f16a2_1.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/libzlib-1.3.2-hef77f89_4.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/ncurses-6.6-h2b6f883_1.conda
-      - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/nodejs-26.14.0-ha4f402d_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/nodejs-26.15.0-ha4f402d_0.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/openssl-3.6.5-he6ad1d5_0.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/python-3.15.3-h1c0d211_100_cp315.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/tk-8.6.13-noxft_hf03c496_4.conda
@@ -147,7 +147,7 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/osx-arm64/libuv-1.52.1-h1a92334_1.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-arm64/libzlib-1.3.2-hd9a3630_4.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-arm64/ncurses-6.6-he64c551_1.conda
-      - conda: https://conda.anaconda.org/conda-forge/osx-arm64/nodejs-26.14.0-ha9252c2_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/osx-arm64/nodejs-26.15.0-ha9252c2_0.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-arm64/openssl-3.6.5-h55eecbc_0.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-arm64/python-3.15.3-h3dc335a_100_cp315.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-arm64/tk-8.6.13-hbeba79b_4.conda
@@ -521,34 +521,34 @@ packages:
     - ncurses >=6.6,<7.0a0
   size: 911196
   timestamp: 1786355078102
-- conda: https://conda.anaconda.org/conda-forge/linux-64/nodejs-26.14.0-hcdbb10b_0.conda
-  sha256: 36e43f2720fc4ba32c6145b0d687f7b1a6fc7720e57c76f5e33ab3715e5c292f
-  md5: e059c138f760d5931f3392ffac465b45
+- conda: https://conda.anaconda.org/conda-forge/linux-64/nodejs-26.15.0-hcdbb10b_0.conda
+  sha256: 5c4a6af64e9d28a3cf68cae153bb439811ce6c60048fd256b146f98842f6da60
+  md5: 603565181b4ecbd5567892f3da294d03
   depends:
   - libstdcxx >=15
   - libgcc >=15
   - __glibc >=2.28,<3.0.a0
-  - c-ares >=1.34.9,<2.0a0
-  - libnghttp2 >=1.71.0,<2.0a0
-  - icu >=79.1,<80.0a0
-  - libabseil >=20260817.0,<20260818.0a0
-  - libabseil * cxx17*
-  - libuv >=1.52.1,<2.0a0
   - openssl >=3.5.10,<4.0a0
-  - libsqlite >=3.54.1,<4.0a0
+  - zstd >=1.6.0,<1.7.0a0
   - libbrotlicommon >=1.2.1,<1.3.0a0
   - libbrotlienc >=1.2.1,<1.3.0a0
   - libbrotlidec >=1.2.1,<1.3.0a0
-  - zstd >=1.6.0,<1.7.0a0
+  - libsqlite >=3.55.0,<4.0a0
+  - icu >=79.1,<80.0a0
+  - libabseil >=20260817.0,<20260818.0a0
+  - libabseil * cxx17*
+  - libnghttp2 >=1.71.0,<2.0a0
+  - c-ares >=1.34.9,<2.0a0
   - libzlib >=1.3.2,<2.0a0
+  - libuv >=1.52.1,<2.0a0
   license: MIT
   license_family: MIT
   purls: []
   run_exports:
     weak:
-    - nodejs >=26.14.0,<27.0a0
-  size: 20588214
-  timestamp: 1796587120411
+    - nodejs >=26.15.0,<27.0a0
+  size: 20641798
+  timestamp: 1797363458083
 - conda: https://conda.anaconda.org/conda-forge/linux-64/openssl-3.6.5-h781a0a9_0.conda
   sha256: 9c1533f1cf784f0e250919c0c9762d0b0e6bc727a79290ffb7cea1ceca1d038c
   md5: 5a51a2ea653f120240b1a9bf76e0aae9
@@ -955,34 +955,34 @@ packages:
     - ncurses >=6.6,<7.0a0
   size: 955422
   timestamp: 1786355019431
-- conda: https://conda.anaconda.org/conda-forge/linux-aarch64/nodejs-26.14.0-ha4f402d_0.conda
-  sha256: a4466430720183171d2bee1795cf09ac3f2f4758bedea3e5878fdad9e6db0504
-  md5: b4800604c74ec0d11557a7198b059aac
+- conda: https://conda.anaconda.org/conda-forge/linux-aarch64/nodejs-26.15.0-ha4f402d_0.conda
+  sha256: ae72929cc1a682900916ee305f63007c4e25a4562ff25353eacbe23170653f2f
+  md5: 6b39b17548646dd788a46204fa963b02
   depends:
-  - libgcc >=15
   - __glibc >=2.28,<3.0.a0
+  - libgcc >=15
   - libstdcxx >=15
-  - libsqlite >=3.54.1,<4.0a0
+  - libzlib >=1.3.2,<2.0a0
+  - libuv >=1.52.1,<2.0a0
+  - zstd >=1.6.0,<1.7.0a0
+  - libnghttp2 >=1.71.0,<2.0a0
+  - libabseil >=20260817.0,<20260818.0a0
+  - libabseil * cxx17*
   - libbrotlicommon >=1.2.1,<1.3.0a0
   - libbrotlienc >=1.2.1,<1.3.0a0
   - libbrotlidec >=1.2.1,<1.3.0a0
-  - c-ares >=1.34.9,<2.0a0
-  - libzlib >=1.3.2,<2.0a0
   - openssl >=3.5.10,<4.0a0
-  - libabseil >=20260817.0,<20260818.0a0
-  - libabseil * cxx17*
-  - libnghttp2 >=1.71.0,<2.0a0
-  - libuv >=1.52.1,<2.0a0
-  - zstd >=1.6.0,<1.7.0a0
   - icu >=79.1,<80.0a0
+  - c-ares >=1.34.9,<2.0a0
+  - libsqlite >=3.55.0,<4.0a0
   license: MIT
   license_family: MIT
   purls: []
   run_exports:
     weak:
-    - nodejs >=26.14.0,<27.0a0
-  size: 27418567
-  timestamp: 1796587191921
+    - nodejs >=26.15.0,<27.0a0
+  size: 27439126
+  timestamp: 1797363532581
 - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/openssl-3.6.5-he6ad1d5_0.conda
   sha256: 238136f1df197ecd89bafd728a34d0642176f3170423d13d8276746d675a9485
   md5: 92aec5ec417d2ce9ae109e6c5ad377ff
@@ -1375,33 +1375,33 @@ packages:
     - ncurses >=6.6,<7.0a0
   size: 804298
   timestamp: 1786355189145
-- conda: https://conda.anaconda.org/conda-forge/osx-arm64/nodejs-26.14.0-ha9252c2_0.conda
-  sha256: 144f28072413162c811d27d16fc145685bd5a4398a821da721a8fbfa3f5bc1fa
-  md5: b52057c0fba30b558ae2110e88f04200
+- conda: https://conda.anaconda.org/conda-forge/osx-arm64/nodejs-26.15.0-ha9252c2_0.conda
+  sha256: 96e5dc01bdc9b199bba330a79e619313b5bae5780538acf93932543a22027bad
+  md5: c563a89324100a37eac75e30adef4058
   depends:
-  - libcxx >=22
   - __osx >=12.0
-  - libsqlite >=3.54.1,<4.0a0
-  - zstd >=1.6.0,<1.7.0a0
+  - libcxx >=22
+  - libabseil >=20260817.0,<20260818.0a0
+  - libabseil * cxx17*
   - libnghttp2 >=1.71.0,<2.0a0
+  - zstd >=1.6.0,<1.7.0a0
+  - c-ares >=1.34.9,<2.0a0
+  - openssl >=3.5.10,<4.0a0
   - libbrotlicommon >=1.2.1,<1.3.0a0
   - libbrotlienc >=1.2.1,<1.3.0a0
   - libbrotlidec >=1.2.1,<1.3.0a0
-  - c-ares >=1.34.9,<2.0a0
   - libuv >=1.52.1,<2.0a0
   - libzlib >=1.3.2,<2.0a0
   - icu >=79.1,<80.0a0
-  - openssl >=3.5.10,<4.0a0
-  - libabseil >=20260817.0,<20260818.0a0
-  - libabseil * cxx17*
+  - libsqlite >=3.55.0,<4.0a0
   license: MIT
   license_family: MIT
   purls: []
   run_exports:
     weak:
-    - nodejs >=26.14.0,<27.0a0
-  size: 19764361
-  timestamp: 1796587164590
+    - nodejs >=26.15.0,<27.0a0
+  size: 19771775
+  timestamp: 1797363727862
 - conda: https://conda.anaconda.org/conda-forge/osx-arm64/openssl-3.6.5-h55eecbc_0.conda
   sha256: 44fbc526456571a9fb8fa18157f6f269d4d4bd40eef20183a93b9c9296f94497
   md5: 45d9179cdf6e53d88aec034246f0dad6

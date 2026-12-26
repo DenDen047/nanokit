@@ -37,7 +37,9 @@
   "permissions": [
     { "action": "external_directory", "resource": "*", "effect": "ask" }
   ],
-  // Web を読む道具だけをつなぐ。Notion・Slack・Gmail などは、読んだ中身がモデルの送り先へ渡るのでつながない。
+  // MCP は Claude Code と同じものをつなぐ。読んだ中身はモデルの送り先へ渡る。
+  // ここには全フォルダ共通のものだけを置き、nanokit の agent-config-sync が登録する。Slack・Notion・Google などは
+  // claude-settings が各クライアントのフォルダに置く opencode.json でつなぐ。
   "mcp": {
     "servers": {
       // --isolated で毎回まっさらなプロファイルにし、Claude Code 側の Playwright のログイン状態を渡さない。

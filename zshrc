@@ -88,6 +88,9 @@ alias cc="claude --allow-dangerously-skip-permissions"
 # 📦 direnv
 eval "$(direnv hook zsh)"
 
+# 🔌 codex / grok / agy: add the client's MCP servers in nested repositories (claude-settings)
+[[ -r "$HOME/.config/claude-settings/agent-launch.zsh" ]] && source "$HOME/.config/claude-settings/agent-launch.zsh"
+
 # 🥟 bun
 alias bunx="bun x"
 

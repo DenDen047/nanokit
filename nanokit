@@ -150,6 +150,35 @@ register_shared_http_mcp() {
             print_success "Antigravity MCP '$name' -> $url"
         fi
     fi
+
+    register_opencode_mcp "$name" "$diff_only" "$url"
+}
+
+# Register one MCP in OpenCode's global config: a URL, or a command with its arguments.
+# `opencode mcp add` keeps the comments in opencode.jsonc and replaces an existing entry.
+# Grok needs no registration: it reads Claude Code's ~/.claude.json itself.
+register_opencode_mcp() {
+    local name="$1"
+    local diff_only="$2"
+    shift 2
+    command -v opencode &> /dev/null && command -v jq &> /dev/null || return 0
+
+    # `debug config` prints the parsed config, so comments in the file do not matter.
+    local current
+    current="$(cd "$HOME" && opencode debug config 2>/dev/null | jq -r --arg n "$name" \
+        '[.[] | select(.type == "document") | .info.mcp.servers[$n] // empty] | last // empty
+         | .url // (.command | join(" "))' 2>/dev/null || true)"
+    if [[ "$current" == "$*" ]]; then
+        [[ "$diff_only" == true ]] || print_info "OpenCode MCP '$name' already uses $*"
+    elif [[ "$diff_only" == true ]]; then
+        echo "MCP DIFF: OpenCode '$name' -> $*"
+    elif [[ $# -eq 1 && "$1" == http* ]]; then
+        opencode mcp add "$name" --global --url "$1" >/dev/null
+        print_success "OpenCode MCP '$name' -> $1"
+    else
+        opencode mcp add "$name" --global -- "$@" >/dev/null
+        print_success "OpenCode MCP '$name' -> $*"
+    fi
 }
 
 # Register one stdio MCP (a command) in every installed local agent client.
@@ -203,6 +232,8 @@ register_shared_stdio_mcp() {
             print_success "Antigravity MCP '$name' -> $cmd $args"
         fi
     fi
+
+    register_opencode_mcp "$name" "$diff_only" "$cmd" "$@"
 }
 
 sync_shared_mcps() {

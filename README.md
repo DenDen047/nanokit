@@ -397,7 +397,7 @@ This will:
 3. Link every `claude/skills/*/SKILL.md` directory to `~/.claude/skills/`, `~/.agents/skills/`, and `~/.gemini/config/skills/`.
 4. Upsert portable keys from `codex/config.toml` into the stateful `~/.codex/config.toml` without touching host-specific sections.
 5. Link nanokit-managed Codex command rules from `codex/rules/*.rules` into `~/.codex/rules/`.
-6. Register client-safe HTTP MCPs (`scrapling`, `zotero`, `deepwiki`, `exa`, `tripo`) in every installed CLI (Claude Code, Codex, Antigravity, OpenCode). Grok reads Claude Code's `~/.claude.json` itself.
+6. Register client-safe HTTP MCPs (`scrapling`, `zotero`, `deepwiki`, `tripo`) in every installed CLI (Claude Code, Codex, Antigravity, OpenCode), and `exa` in OpenCode only. Grok reads Claude Code's `~/.claude.json` itself.
 7. Link `antigravity/rules/*.md` into `~/.gemini/config/rules/` and merge the named hooks in `antigravity/hooks.json` into `~/.gemini/config/hooks.json`.
 8. Register Claude Code plugin marketplaces and plugins.
 

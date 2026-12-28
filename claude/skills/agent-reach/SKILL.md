@@ -33,7 +33,7 @@ Upstream's own rule is to prefer the agent's native tools for public content and
 
 | Ask | Backend | Details |
 |---|---|---|
-| Web search | `exa` MCP (`web_search_exa`) | [references/search.md](references/search.md) |
+| Web search | The agent's built-in web search (`WebSearch` in Claude Code); in OpenCode, the `exa` MCP (`web_search_exa`) | — |
 | A web page / article / RSS feed | Jina Reader, scrapling MCP, feedparser | [references/web.md](references/web.md) |
 | YouTube video, subtitles | `yt-dlp`, or `agent-reach youtube` | [references/video.md](references/video.md) |
 | GitHub repo, code, issues, PRs | `gh` | [references/dev.md](references/dev.md) |

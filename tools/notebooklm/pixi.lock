@@ -60,7 +60,7 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/noarch/playwright-python-1.66.1-pyh5ded981_0.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/python_abi-3.15-9_cp315.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/tzdata-2026e-h5d301ff_0.conda
-      - pypi: git+https://github.com/teng-lin/notebooklm-py?branch=main#7ea1676d4baea254de4d1c7d985ce2dd1e99b631
+      - pypi: git+https://github.com/teng-lin/notebooklm-py?branch=main#60efd08da19fd2facb6bef41d28248f836ff9d0c
       - pypi: https://files.pythonhosted.org/packages/04/4b/29cac41a4d98d144bf5f6d33995617b185d14b22401f75ca86f384e87ff1/h11-0.16.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/18/9e/fe8e0e95757f448e97099819bdfcd0efeea28b85abb4944c13fa9165fe16/markdown_it_py-4.4.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/1e/69/7571ad1e4f4bc84a53d917d18e4cf0b75c2c71b2ee5baeb44637a91c47f6/pygments-2.21.1-py3-none-any.whl
@@ -110,7 +110,7 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/noarch/playwright-python-1.66.1-pyh5ded981_0.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/python_abi-3.15-9_cp315.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/tzdata-2026e-h5d301ff_0.conda
-      - pypi: git+https://github.com/teng-lin/notebooklm-py?branch=main#7ea1676d4baea254de4d1c7d985ce2dd1e99b631
+      - pypi: git+https://github.com/teng-lin/notebooklm-py?branch=main#60efd08da19fd2facb6bef41d28248f836ff9d0c
       - pypi: https://files.pythonhosted.org/packages/04/4b/29cac41a4d98d144bf5f6d33995617b185d14b22401f75ca86f384e87ff1/h11-0.16.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/18/9e/fe8e0e95757f448e97099819bdfcd0efeea28b85abb4944c13fa9165fe16/markdown_it_py-4.4.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/1e/69/7571ad1e4f4bc84a53d917d18e4cf0b75c2c71b2ee5baeb44637a91c47f6/pygments-2.21.1-py3-none-any.whl
@@ -155,7 +155,7 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/osx-arm64/python-3.15.3-h3dc335a_101_cp315.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-arm64/tk-8.6.13-hbeba79b_4.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-arm64/zstd-1.6.0-hc9dc16f_0.conda
-      - pypi: git+https://github.com/teng-lin/notebooklm-py?branch=main#7ea1676d4baea254de4d1c7d985ce2dd1e99b631
+      - pypi: git+https://github.com/teng-lin/notebooklm-py?branch=main#60efd08da19fd2facb6bef41d28248f836ff9d0c
       - pypi: https://files.pythonhosted.org/packages/04/4b/29cac41a4d98d144bf5f6d33995617b185d14b22401f75ca86f384e87ff1/h11-0.16.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/18/9e/fe8e0e95757f448e97099819bdfcd0efeea28b85abb4944c13fa9165fe16/markdown_it_py-4.4.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/1e/69/7571ad1e4f4bc84a53d917d18e4cf0b75c2c71b2ee5baeb44637a91c47f6/pygments-2.21.1-py3-none-any.whl
@@ -1547,9 +1547,9 @@ packages:
     - zstd >=1.6.0,<1.7.0a0
   size: 388749
   timestamp: 1795494333013
-- pypi: git+https://github.com/teng-lin/notebooklm-py?branch=main#7ea1676d4baea254de4d1c7d985ce2dd1e99b631
+- pypi: git+https://github.com/teng-lin/notebooklm-py?branch=main#60efd08da19fd2facb6bef41d28248f836ff9d0c
   name: notebooklm-py
-  version: 0.8.7
+  version: 0.8.8
   requires_dist:
   - httpx>=0.27.0,<0.29
   - idna>=3.6,<4
@@ -1560,7 +1560,7 @@ packages:
   - markdownify>=0.14.1,<2 ; extra == 'markdown'
   - playwright>=1.40.0,<2 ; extra == 'browser'
   - rookie-cookies>=0.1.0,<1 ; extra == 'cookies'
-  - curl-cffi>=0.15.0,<1 ; extra == 'impersonate'
+  - curl-cffi>=0.15.0,<0.17.1 ; extra == 'impersonate'
   - gpsoauth>=1.1.0 ; extra == 'headless'
   - grpcio==1.84.0 ; extra == 'android'
   - protobuf==7.36.2 ; extra == 'android'
